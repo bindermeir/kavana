@@ -46,7 +46,4 @@ next-env.d.ts
 # calendar research: large downloads and generated sandbox corpora
 .claude/settings.local.json
 calendar-research/_downloads/
-calendar-research/_work/
-calendar-research/sandbox/*/corpus/
-calendar-research/sandbox/*/astronomy/
 __pycache__/

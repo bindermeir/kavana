@@ -1,0 +1,47 @@
+שכבה	יחידה	קובץ	שורות
+1	בראשית - שכבה לא-כוהנית (JE)	layer-1/Gen_JE.txt	1203
+1	שמות - שכבה לא-כוהנית (JE)	layer-1/Exod_JE.txt	598
+1	במדבר - שכבה לא-כוהנית (JE)	layer-1/Num_JE.txt	293
+2	עמוס	layer-2/Amos_1-9.txt	146
+2	הושע	layer-2/Hos_1-14.txt	197
+2	מיכה פרקים 1-3	layer-2/Mic_1-3.txt	41
+2	ישעיהו פרקים 1-23	layer-2/Isa_1-23.txt	441
+2	ישעיהו פרקים 28-33	layer-2/Isa_28-33.txt	139
+3	דברים - ספר דברים (D)	layer-3/Deut_D.txt	951
+3	יהושע	layer-3/Josh_1-24.txt	658
+3	שופטים	layer-3/Judg_1-21.txt	618
+3	שמואל א	layer-3/1Sam_1-31.txt	811
+3	שמואל ב	layer-3/2Sam_1-24.txt	695
+3	מלכים א	layer-3/1Kgs_1-22.txt	817
+3	מלכים ב	layer-3/2Kgs_1-25.txt	719
+3	ישעיהו פרקים 36-39	layer-3/Isa_36-39.txt	90
+3	צפניה	layer-3/Zeph_1-3.txt	53
+3	נחום	layer-3/Nah_1-3.txt	47
+3	חבקוק	layer-3/Hab_1-3.txt	56
+3	ירמיהו	layer-3/Jer_1-52.txt	1364
+4	בראשית - המקור הכוהני (P)	layer-4/Gen_P.txt	351
+4	שמות - המקור הכוהני (P)	layer-4/Exod_P.txt	625
+4	ויקרא - המקור הכוהני (P)	layer-4/Lev_P.txt	524
+4	ויקרא - קובץ הקדושה (H)	layer-4/Lev_H.txt	335
+4	במדבר - המקור הכוהני (P)	layer-4/Num_P.txt	1003
+4	דברים - המקור הכוהני (P)	layer-4/Deut_P.txt	9
+4	יחזקאל	layer-4/Ezek_1-48.txt	1273
+4	ישעיהו פרקים 34-35	layer-4/Isa_34-35.txt	27
+4	ישעיהו פרקים 40-55	layer-4/Isa_40-55.txt	333
+4	איכה	layer-4/Lam_1-5.txt	154
+4	עובדיה	layer-4/Obad_1-1.txt	21
+5	חגי	layer-5/Hag_1-2.txt	38
+5	זכריה פרקים 1-8	layer-5/Zech_1-8.txt	121
+5	ישעיהו פרקים 56-66	layer-5/Isa_56-66.txt	192
+5	מלאכי	layer-5/Mal_1-3.txt	55
+5	יואל	layer-5/Joel_1-4.txt	73
+5	מיכה פרקים 4-7	layer-5/Mic_4-7.txt	64
+5	יונה	layer-5/Jonah_1-4.txt	48
+5	רות	layer-5/Ruth_1-4.txt	85
+5	איוב	layer-5/Job_1-42.txt	1070
+5	משלי	layer-5/Prov_1-31.txt	915
+5	תהלים	layer-5/Ps_1-150.txt	2527
+5	עזרא	layer-5/Ezra_1-10.txt	280
+5	נחמיה	layer-5/Neh_1-13.txt	405
+5	דברי הימים א	layer-5/1Chr_1-29.txt	943
+5	דברי הימים ב	layer-5/2Chr_1-36.txt	822

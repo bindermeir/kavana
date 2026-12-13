@@ -1,0 +1,118 @@
+שכבה	יחידה	קובץ	שורות
+1	בראשית - שכבה לא-כוהנית (JE)	layer-1/Gen_JE.txt	1203
+1	שמות - שכבה לא-כוהנית (JE)	layer-1/Exod_JE.txt	598
+1	במדבר - שכבה לא-כוהנית (JE)	layer-1/Num_JE.txt	293
+2	עמוס	layer-2/Amos_1-9.txt	146
+2	הושע	layer-2/Hos_1-14.txt	197
+2	מיכה פרקים 1-3	layer-2/Mic_1-3.txt	41
+2	ישעיהו פרקים 1-23	layer-2/Isa_1-23.txt	441
+2	ישעיהו פרקים 28-33	layer-2/Isa_28-33.txt	139
+3	דברים - ספר דברים (D)	layer-3/Deut_D.txt	951
+3	יהושע	layer-3/Josh_1-24.txt	658
+3	שופטים	layer-3/Judg_1-21.txt	618
+3	שמואל א	layer-3/1Sam_1-31.txt	811
+3	שמואל ב	layer-3/2Sam_1-24.txt	695
+3	מלכים א	layer-3/1Kgs_1-22.txt	817
+3	מלכים ב	layer-3/2Kgs_1-25.txt	719
+3	ישעיהו פרקים 36-39	layer-3/Isa_36-39.txt	90
+3	צפניה	layer-3/Zeph_1-3.txt	53
+3	נחום	layer-3/Nah_1-3.txt	47
+3	חבקוק	layer-3/Hab_1-3.txt	56
+3	ירמיהו	layer-3/Jer_1-52.txt	1364
+4	בראשית - המקור הכוהני (P)	layer-4/Gen_P.txt	351
+4	שמות - המקור הכוהני (P)	layer-4/Exod_P.txt	625
+4	ויקרא - המקור הכוהני (P)	layer-4/Lev_P.txt	524
+4	ויקרא - קובץ הקדושה (H)	layer-4/Lev_H.txt	335
+4	במדבר - המקור הכוהני (P)	layer-4/Num_P.txt	1003
+4	דברים - המקור הכוהני (P)	layer-4/Deut_P.txt	9
+4	יחזקאל	layer-4/Ezek_1-48.txt	1273
+4	ישעיהו פרקים 34-35	layer-4/Isa_34-35.txt	27
+4	ישעיהו פרקים 40-55	layer-4/Isa_40-55.txt	333
+4	איכה	layer-4/Lam_1-5.txt	154
+4	עובדיה	layer-4/Obad_1-1.txt	21
+5	חגי	layer-5/Hag_1-2.txt	38
+5	זכריה פרקים 1-8	layer-5/Zech_1-8.txt	121
+5	ישעיהו פרקים 56-66	layer-5/Isa_56-66.txt	192
+5	מלאכי	layer-5/Mal_1-3.txt	55
+5	יואל	layer-5/Joel_1-4.txt	73
+5	מיכה פרקים 4-7	layer-5/Mic_4-7.txt	64
+5	יונה	layer-5/Jonah_1-4.txt	48
+5	רות	layer-5/Ruth_1-4.txt	85
+5	איוב	layer-5/Job_1-42.txt	1070
+5	משלי	layer-5/Prov_1-31.txt	915
+5	תהלים	layer-5/Ps_1-150.txt	2527
+5	עזרא	layer-5/Ezra_1-10.txt	280
+5	נחמיה	layer-5/Neh_1-13.txt	405
+5	דברי הימים א	layer-5/1Chr_1-29.txt	943
+5	דברי הימים ב	layer-5/2Chr_1-36.txt	822
+6	קהלת	layer-6/Eccl_1-12.txt	222
+6	אסתר	layer-6/Esth_1-10.txt	167
+6	שיר השירים	layer-6/Song_1-8.txt	117
+6	זכריה פרקים 9-14	layer-6/Zech_9-14.txt	90
+6	ישעיהו פרקים 24-27	layer-6/Isa_24-27.txt	69
+6	ספר חנוך א פרקים 1-36	layer-6/1Enoch_1-36.txt	247
+6	ספר חנוך א פרקים 72-82	layer-6/1Enoch_72-82.txt	153
+6	קומראן 4Q201	layer-6/qumran/4Q201.txt	93
+6	קומראן 4Q202	layer-6/qumran/4Q202.txt	55
+6	קומראן 4Q208	layer-6/qumran/4Q208.txt	124
+6	קומראן 4Q209	layer-6/qumran/4Q209.txt	171
+6	קומראן 4Q210	layer-6/qumran/4Q210.txt	25
+6	קומראן 4Q211	layer-6/qumran/4Q211.txt	16
+6	קומראן 1Q21	layer-6/qumran/1Q21.txt	106
+6	קומראן 4Q213	layer-6/qumran/4Q213.txt	57
+6	קומראן 4Q213a	layer-6/qumran/4Q213a.txt	44
+6	קומראן 4Q213b	layer-6/qumran/4Q213b.txt	6
+6	קומראן 4Q214	layer-6/qumran/4Q214.txt	33
+6	קומראן 4Q214a	layer-6/qumran/4Q214a.txt	17
+6	קומראן 4Q214b	layer-6/qumran/4Q214b.txt	23
+7	דניאל	layer-7/Dan_1-12.txt	357
+7	ספר חנוך א פרקים 83-90	layer-7/1Enoch_83-90.txt	157
+7	ספר חנוך א פרקים 91-107	layer-7/1Enoch_91-107.txt	190
+7	ספר היובלים	layer-7/Jubilees.txt	1305
+7	קומראן 4Q203	layer-7/qumran/4Q203.txt	81
+7	קומראן 4Q204	layer-7/qumran/4Q204.txt	126
+7	קומראן 4Q205	layer-7/qumran/4Q205.txt	31
+7	קומראן 4Q206	layer-7/qumran/4Q206.txt	86
+7	קומראן 4Q207	layer-7/qumran/4Q207.txt	6
+7	קומראן 4Q212	layer-7/qumran/4Q212.txt	55
+7	קומראן 1Q23	layer-7/qumran/1Q23.txt	83
+7	קומראן 2Q26	layer-7/qumran/2Q26.txt	4
+7	קומראן 4Q530	layer-7/qumran/4Q530.txt	74
+7	קומראן 4Q531	layer-7/qumran/4Q531.txt	195
+7	קומראן 4Q532	layer-7/qumran/4Q532.txt	36
+7	קומראן 4Q533	layer-7/qumran/4Q533.txt	26
+7	קומראן 6Q8	layer-7/qumran/6Q8.txt	68
+7	קומראן 1Q17	layer-7/qumran/1Q17.txt	6
+7	קומראן 1Q18	layer-7/qumran/1Q18.txt	10
+7	קומראן 2Q19	layer-7/qumran/2Q19.txt	5
+7	קומראן 2Q20	layer-7/qumran/2Q20.txt	11
+7	קומראן 3Q5	layer-7/qumran/3Q5.txt	21
+7	קומראן 4Q216	layer-7/qumran/4Q216.txt	85
+7	קומראן 4Q217	layer-7/qumran/4Q217.txt	41
+7	קומראן 4Q218	layer-7/qumran/4Q218.txt	4
+7	קומראן 4Q219	layer-7/qumran/4Q219.txt	45
+7	קומראן 4Q220	layer-7/qumran/4Q220.txt	11
+7	קומראן 4Q221	layer-7/qumran/4Q221.txt	84
+7	קומראן 4Q222	layer-7/qumran/4Q222.txt	18
+7	קומראן 4Q223_224	layer-7/qumran/4Q223_224.txt	193
+7	קומראן 11Q12	layer-7/qumran/11Q12.txt	56
+7	קומראן 4Q225	layer-7/qumran/4Q225.txt	49
+7	קומראן 4Q226	layer-7/qumran/4Q226.txt	68
+7	קומראן 4Q227	layer-7/qumran/4Q227.txt	12
+7	קומראן 4Q228	layer-7/qumran/4Q228.txt	25
+7	קומראן 11Q19	layer-7/qumran/11Q19.txt	1068
+7	קומראן 11Q20	layer-7/qumran/11Q20.txt	252
+7	קומראן 11Q21	layer-7/qumran/11Q21.txt	15
+7	קומראן 4Q524	layer-7/qumran/4Q524.txt	78
+7	קומראן 4Q365a	layer-7/qumran/4Q365a.txt	53
+7	קומראן 4Q394	layer-7/qumran/4Q394.txt	146
+7	קומראן 4Q395	layer-7/qumran/4Q395.txt	12
+7	קומראן 4Q396	layer-7/qumran/4Q396.txt	39
+7	קומראן 4Q397	layer-7/qumran/4Q397.txt	55
+7	קומראן 4Q398	layer-7/qumran/4Q398.txt	43
+7	קומראן 4Q399	layer-7/qumran/4Q399.txt	8
+7	קומראן 4Q242	layer-7/qumran/4Q242.txt	14
+7	קומראן 4Q243	layer-7/qumran/4Q243.txt	128
+7	קומראן 4Q244	layer-7/qumran/4Q244.txt	35
+7	קומראן 4Q245	layer-7/qumran/4Q245.txt	25
+7	קומראן 4Q246	layer-7/qumran/4Q246.txt	18
