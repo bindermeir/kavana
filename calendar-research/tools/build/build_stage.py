@@ -16,7 +16,7 @@ def load_book(b):
             for ch in el:
                 tag = ch.tag.replace(NS, '')
                 if tag == 'note': pass
-                elif tag == 'w': parts.append(('w', (ch.text or '').replace('/', '')))
+                elif tag == 'w': parts.append(('w', ''.join(ch.itertext()).replace('/', '')))
                 elif tag == 'seg':
                     t = ch.get('type')
                     if t == 'x-maqqef': parts.append(('m', '־'))
