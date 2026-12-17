@@ -8,9 +8,21 @@ import csv, json, math, ephem
 from collections import defaultdict, Counter
 
 DUB = 2415020
-SHIFTS = [0, 2, -2, 4, -4]
+SHIFTS = [0, 2, -2, 4, -4, 1, -1]
+STRESS = [0, 2, -2, 4, -4]
 MODELS = {  # month day-1 = this civil day (for B/C: the civil date whose evening opens day 1)
-    'B': ('B_day', 0), 'C': ('C_day', 0), 'conj+1': ('conj_day', 1), 'last+1': ('last_day', 1)}
+    'B': ('B_day', 0), 'C': ('C_day', 0), 'conj+1': ('conj_day', 1), 'last+1': ('last_day', 1),
+    # variants: an observing calendar never lets a month exceed 30 days (day 31 is forced to be day 1)
+    'B-cap30': ('B_day', 0), 'C-cap30': ('C_day', 0)}
+
+
+def starts(lun, model):
+    col, add = MODELS[model]
+    S = [r[col] + add for r in lun]
+    if model.endswith('cap30'):
+        for i in range(1, len(S)):
+            if S[i] - S[i - 1] > 30: S[i] = S[i - 1] + 30
+    return S
 CONV = {'exclusive': 150, 'inclusive': 149}
 WEEK = ['שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת', 'ראשון']
 CUT_YEAR_DN = None  # day number of 1000/01/01 BCE, set below
@@ -54,8 +66,7 @@ END_DN = int(math.floor(ephem.Date('71/1/1') + 0.5)) + DUB
 
 
 def find(lun, model, target):
-    col, add = MODELS[model]
-    S = [r[col] + add for r in lun]
+    S = starts(lun, model)
     res = []
     for k in range(len(S) - 15):
         if S[k + 6] - S[k + 1] != target: continue
@@ -111,12 +122,13 @@ def main():
                     sets[(model, conv, s)].add(c['k'])
     # robustness: same lunation k a candidate at every shift
     for d in allc:
-        d['robust_all_shifts'] = all(d['k'] in sets[(d['model'], d['conv'], s)] for s in SHIFTS)
+        d['robust_all_shifts'] = all(d['k'] in sets[(d['model'], d['conv'], s)] for s in STRESS)
+        d['robust_pm1h'] = all(d['k'] in sets[(d['model'], d['conv'], s)] for s in (0, 1, -1))
         d['robust_pm2h'] = all(d['k'] in sets[(d['model'], d['conv'], s)] for s in (0, 2, -2))
     cols = ['model', 'conv', 'shift', 'k', 'year', 'era', 'conj_jd', 'm1', 'm1_dn', 'd217', 'd217_jdn', 'd217_wd',
             'd717', 'd717_jdn', 'd717_wd', 'd1001', 'lens', 'y601_12', 'D12', 'count12', 'y601_13', 'D13', 'count13',
             'solar365_12', 'solar365_13', 'dVern', 'dAut', 'vern_ok', 'vern_601_months', 'aut_ok', 'aut_601_months',
-            'pre1000', 'robust_pm2h', 'robust_all_shifts']
+            'pre1000', 'robust_pm1h', 'robust_pm2h', 'robust_all_shifts']
     with open('candidates.tsv', 'w') as f:
         f.write('\t'.join(cols) + '\n')
         for d in sorted(allc, key=lambda d: (d['shift'] != 0, d['shift'], d['model'], d['conv'], d['k'])):
@@ -137,6 +149,8 @@ def main():
                 robust_all_pre=sum(1 for d in pre if d['robust_all_shifts']),
                 robust_pm2_pre=sum(1 for d in pre if d['robust_pm2h']),
                 robust_all_post=sum(1 for d in post if d['robust_all_shifts']),
+                robust_pm1_pre=sum(1 for d in pre if d['robust_pm1h']), robust_pm1_post=sum(1 for d in post if d['robust_pm1h']),
+                robust_pm2_post=sum(1 for d in post if d['robust_pm2h']),
                 vern=sum(d['vern_ok'] for d in c0), aut=sum(d['aut_ok'] for d in c0),
                 vern_post=sum(d['vern_ok'] for d in post), aut_post=sum(d['aut_ok'] for d in post),
                 vern_robust_pre=sum(d['vern_ok'] and d['robust_all_shifts'] for d in pre),
@@ -148,6 +162,8 @@ def main():
                 vern_601=dict(Counter(d['vern_601_months'] for d in c0 if d['vern_ok'])),
                 aut_601=dict(Counter(d['aut_601_months'] for d in c0 if d['aut_ok'])),
                 min_gap_years=None)
+            tab[key]['by500'] = dict(Counter(str((d['year'] - 1) // 500 * 500 if d['year'] < 0 else 0) for d in c0))
+            tab[key]['dVern'] = sorted(d['dVern'] for d in c0) if conv == 'exclusive' else None
             ys = sorted(d['m1_dn'] for d in c0)
             if len(ys) > 1:
                 gaps = [(b - a) / 365.25 for a, b in zip(ys, ys[1:])]
@@ -159,10 +175,10 @@ def main():
     for model, (col, add) in MODELS.items():
         for lo, hi, name in ((START_DN, CUT_YEAR_DN, 'pre'), (CUT_YEAR_DN, END_DN, 'post')):
             idx = [i for i, r in enumerate(luns[0]) if lo <= r[col] < hi]
-            for s in (2, -2, 4, -4):
+            for s in (1, -1, 2, -2, 4, -4):
                 ch = sum(1 for i in idx if luns[s][i][col] != luns[0][i][col])
                 sens[f'{model}|{name}|{s}'] = round(100 * ch / len(idx), 1)
-        S = [r[col] + add for r in luns[0]]
+        S = starts(luns[0], model)
         L = Counter(S[i + 1] - S[i] for i in range(len(S) - 1)); sens[f'{model}|lengths'] = dict(L)
         F = Counter(S[i + 5] - S[i] for i in range(len(S) - 5)); sens[f'{model}|five'] = dict(F)
     summ['sens'] = sens
