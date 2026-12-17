@@ -113,8 +113,8 @@ for L in LAYERS[:N]:
                 if u[0] == 'enoch' and not (u[1] <= c['chapter'] <= u[2]): continue
                 for v in c['verses']:
                     t = v['text']
-                    t = re.sub(r'\s*\[[\d\s,\-–()?]*(?:A\.\s?M\.?|Anno Mundi)?\s*\]', '', t)   # Charles' Anno Mundi computations / bare year ranges
-                    t = re.sub(r'\s*\d[\d\s,\-–()?]*(?:A\.\s?M\.?|Anno Mundi)\]?', '', t)        # same, with a missing opening bracket
+                    t = re.sub(r'\s*\[[\d\s,\-–()?]*(?:A\.\s?[Mm]\.?|Anno Mundi)?\s*\]', '', t)   # Charles' Anno Mundi computations / bare year ranges
+                    t = re.sub(r'\s*\d[\d\s,\-–()?]*(?:A\.\s?[Mm]\.?|Anno Mundi)\]?', '', t)        # same, with a missing opening bracket
                     t = re.sub(r'\s*\[\d+:\d+[a-z]?\]', '', t)                   # cross references
                     t = re.sub(r'\s*\((?:lit\.|i\.e\.|cf\.|Gr\.|Eth\.|or )[^)]*\)', '', t)  # translator notes
                     out.append(f'{c["chapter"]}:{v["verse"]}\t{t.strip()}')
@@ -123,7 +123,7 @@ for L in LAYERS[:N]:
             else: name = 'ספר היובלים'; f2 = 'Jubilees'
             hdr = (f'# {name}\n# שכבה {L["n"]}: {L["title"]} ({L["dating"]})\n'
                    '# הנוסח המלא שרד רק בגעז (אתיופית). כאן: תרגום אנגלי של R.H. Charles (1917), נחלת הכלל. הוסרו חישובי שנים, הפניות והערות המתרגם.\n'
-                   '# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.')
+                   '# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. סימנים אחרים של המתרגם ([ ], < >, ~ ~, ⌈ ⌉, † †) הם סימני ביקורת נוסח שלו (תוספת משוערת, שיבוש וכד\'); אינם חלק מהטקסט העתיק ואין לבסס עליהם מסקנה. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.')
             write(f'{ld}/{f2}.txt', hdr, out); manifest.append((L['n'], name, f'layer-{L["n"]}/{f2}.txt', len(out)))
         elif u[0] in ('qumran', 'qumran_rest'):
             if u[0] == 'qumran': names = u[1]
