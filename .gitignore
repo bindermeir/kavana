@@ -47,3 +47,7 @@ next-env.d.ts
 .claude/settings.local.json
 calendar-research/_downloads/
 __pycache__/
+
+# side-study intermediate data (large; regenerable)
+calendar-research/side-studies/*/data/
+calendar-research/side-studies/*/candidates*.tsv
