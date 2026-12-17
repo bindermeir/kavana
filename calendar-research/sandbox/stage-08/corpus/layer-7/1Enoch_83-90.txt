@@ -1,7 +1,7 @@
 # ספר חנוך א פרקים 83-90
 # שכבה 7: המאה ה-2 לפנה"ס: דניאל, היובלים, חלקי חנוך המאוחרים, מגילת המקדש, מקצת מעשי התורה (בערך 200-100 לפנה"ס)
 # הנוסח המלא שרד רק בגעז (אתיופית). כאן: תרגום אנגלי של R.H. Charles (1917), נחלת הכלל. הוסרו חישובי שנים, הפניות והערות המתרגם.
-# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
+# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. סימנים אחרים של המתרגם ([ ], < >, ~ ~, ⌈ ⌉, † †) הם סימני ביקורת נוסח שלו (תוספת משוערת, שיבוש וכד'); אינם חלק מהטקסט העתיק ואין לבסס עליהם מסקנה. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
 83:1	And now, my son Methuselah, I will show thee all my visions which I have seen, recounting them before thee.
 83:2	Two visions I saw before I took a wife, and the one was quite unlike the other: the first when I was learning to write: the second before I took thy mother, (when) I saw a terrible vision. And regarding them I prayed to the Lord.
 83:3	I had laid me down in the house of my grandfather Mahalalel, (when) I saw in a vision how the heaven collapsed and was borne off and fell to the earth.

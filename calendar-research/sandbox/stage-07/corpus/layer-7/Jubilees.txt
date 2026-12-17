@@ -1,8 +1,8 @@
 # ספר היובלים
 # שכבה 7: המאה ה-2 לפנה"ס: דניאל, היובלים, חלקי חנוך המאוחרים, מגילת המקדש, מקצת מעשי התורה (בערך 200-100 לפנה"ס)
 # הנוסח המלא שרד רק בגעז (אתיופית). כאן: תרגום אנגלי של R.H. Charles (1917), נחלת הכלל. הוסרו חישובי שנים, הפניות והערות המתרגם.
-# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
-1:1	And it came to pass in the first year of the exodus of the children of Israel out of Egypt, in the third month, on the sixteenth day of the month, [2450 Anno Mundi] that God spake to Moses, saying: 'Come up to Me on the Mount, and I will give thee two tables of stone of the law and of the commandment, which I have written, that thou mayst teach them.'
+# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. סימנים אחרים של המתרגם ([ ], < >, ~ ~, ⌈ ⌉, † †) הם סימני ביקורת נוסח שלו (תוספת משוערת, שיבוש וכד'); אינם חלק מהטקסט העתיק ואין לבסס עליהם מסקנה. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
+1:1	And it came to pass in the first year of the exodus of the children of Israel out of Egypt, in the third month, on the sixteenth day of the month, that God spake to Moses, saying: 'Come up to Me on the Mount, and I will give thee two tables of stone of the law and of the commandment, which I have written, that thou mayst teach them.'
 1:2	And Moses went up into the mount of God, and the glory of the Lord abode on Mount Sinai, and a cloud overshadowed it six days.
 1:3	And He called to Moses on the seventh day out of the midst of the cloud, and the appearance of the glory of the Lord was like a flaming fire on the top of the mount.
 1:4	And Moses was on the Mount forty days and forty nights, and God taught him the earlier and the later history of the division of all the days of the law and of the testimony.
@@ -111,13 +111,13 @@
 4:11	And in the fifth week of the fifth jubilee Seth took Azûrâ his sister to be his wife, and in the fourth (year of the sixth week) she bare him Enos.
 4:12	He began to call on the name of the Lord on the earth.
 4:13	And in the seventh jubilee in the third week Enos took Nôâm his sister to be his wife, and she bare him a son in the third year of the fifth week, and he called his name Kenan.
-4:14	And at the close of the eighth jubilee [325, 386-3992 A.M.] Kenan took Mûalêlêth his sister to be his wife, and she bare him a son in the ninth jubilee, in the first week in the third year of this week, and he called his name Mahalalel.
+4:14	And at the close of the eighth jubilee Kenan took Mûalêlêth his sister to be his wife, and she bare him a son in the ninth jubilee, in the first week in the third year of this week, and he called his name Mahalalel.
 4:15	And in the second week of the tenth jubilee Mahalalel took unto him to wife DinaH, the daughter of Barakiel the daughter of his father's brother, and she bare him a son in the third week in the sixth year, and he called his name Jared, for in his days the angels of the Lord descended on the earth, those who are named the Watchers, that they should instruct the children of men, and that they should do judgment and uprightness on the earth.
 4:16	And in the eleventh jubilee Jared took to himself a wife, and her name was Baraka, the daughter of Râsûjâl, a daughter of his father's brother, in the fourth week of this jubilee, and she bare him a son in the fifth week, in the fourth year of the jubilee, and he called his name Enoch.
 4:17	And he was the first among men that are born on earth who learnt writing and knowledge and wisdom and who wrote down the signs of heaven according to the order of their months in a book, that men might know the seasons of the years according to the order of their separate months.
 4:18	And he was the first to write a testimony and he testified to the sons of men among the generations of the earth, and recounted the weeks of the jubilees, and made known to them the days of the years, and set in order the months and recounted the Sabbaths of the years as we made (them), known to him.
 4:19	And what was and what will be he saw in a vision of his sleep, as it will happen to the children of men throughout their generations until the day of judgment; he saw and understood everything, and wrote his testimony, and placed the testimony on earth for all the children of men and for their generations.
-4:20	And in the twelfth jubilee, [582-88] in the seventh week thereof, he took to himself a wife, and her name was Edna, the daughter of Danel, the daughter of his father's brother, and in the sixth year in this week she bare him a son and he called his name Methuselah.
+4:20	And in the twelfth jubilee, in the seventh week thereof, he took to himself a wife, and her name was Edna, the daughter of Danel, the daughter of his father's brother, and in the sixth year in this week she bare him a son and he called his name Methuselah.
 4:21	And he was moreover with the angels of God these six jubilees of years, and they showed him everything which is on earth and in the heavens, the rule of the sun, and he wrote down everything.
 4:22	And he testified to the Watchers, who had sinned with the daughters of men; for these had begun to unite themselves, so as to be defiled, with the daughters of men, and Enoch testified against (them) all.
 4:23	And he was taken from amongst the children of men, and we conducted him into the Garden of Eden in majesty and honour, and behold there he writes down the condemnation and judgment of the world, and all the wickedness of the children of men.
@@ -382,7 +382,7 @@
 13:5	And he removed from thence unto the mountain . . . Bethel on the west and Ai on the east, and pitched his tent there.
 13:6	And he saw and behold, the land was very wide and good, and everything grew thereon -vines and figs and pomegranates, oaks and ilexes, and terebinths and oil trees, and cedars and cypresses and date trees, and all trees of the field, and there was water on the mountains.
 13:7	And he blessed the Lord who had led him out of Ur of the Chaldees, and had brought him to this land.
-13:8	And it came to pass in the first year, in the seventh week, on the new moon of the first month, 1954 A.M.] that he built an altar on this mountain, and called on the name of the Lord: 'Thou, the eternal God, art my God.'
+13:8	And it came to pass in the first year, in the seventh week, on the new moon of the first month, that he built an altar on this mountain, and called on the name of the Lord: 'Thou, the eternal God, art my God.'
 13:9	And he offered on the altar a burnt sacrifice unto the Lord that He should be with him and not forsake him all the days of his life.
 13:10	And he removed from thence and went towards the south, and he came to Hebron and Hebron was built at that time, and he dwelt there two years, and he went (thence) into the land of the south, to Bealoth, and there was a famine in the land.
 13:11	And Abram went into Egypt in the third year of the week, and he dwelt in Egypt five years before his wife was torn away from him.
@@ -561,7 +561,7 @@
 19:29	And may the Lord God be a father to thee and thou the first-born son, and to the people alway.
 19:30	Go in peace, my son.' And they both went forth together from Abraham.
 19:31	And Rebecca loved Jacob, with all her heart and with all her soul, very much more than Esau; but Isaac loved Esau much more than Jacob.
-20:1	And in the forty-second jubilee, in the first year of the seventh week, Abraham called Ishmael, [2052 (2045?) A.M.] and his twelve sons, and Isaac and his two sons, and the six sons of Keturah, and their sons.
+20:1	And in the forty-second jubilee, in the first year of the seventh week, Abraham called Ishmael, and his twelve sons, and Isaac and his two sons, and the six sons of Keturah, and their sons.
 20:2	And he commanded them that they should observe the way of the Lord; that they should work righteousness, and love each his neighbour, and act on this manner amongst all men; that they should each so walk with regard to them as to do judgment and righteousness on the earth.
 20:3	That they should circumcise their sons, according to the covenant which He had made with them, and not deviate to the right hand or the left of all the paths which the Lord had commanded us; and that we should keep ourselves from all fornication and uncleanness, [and renounce from amongst us all fornication and uncleanness].
 20:4	And if any woman or maid commit fornication amongst you, burn her with fire and let them not commit fornication with her after their eyes and their heart; and let them not take to themselves wives from the daughters of Canaan; for the seed of Canaan will be rooted out of the land.
@@ -574,7 +574,7 @@
 20:11	And he gave to Ishmael and to his sons, and to the sons of Keturah, gifts, and sent them away from Isaac his son, and he gave everything to Isaac his son.
 20:12	And Ishmael and his sons, and the sons of Keturah and their sons, went together and dwelt from Paran to the entering in of Babylon in all the land which is towards the East facing the desert.
 20:13	And these mingled with each other, and their name was called Arabs, and Ishmaelites.
-21:1	And in the sixth year of the seventh week of this jubilee Abraham called Isaac his son, and [2057 (2050?) A.M.] commanded him: saying, 'I am become old, and know not the day of my death, and am full of my days.
+21:1	And in the sixth year of the seventh week of this jubilee Abraham called Isaac his son, and commanded him: saying, 'I am become old, and know not the day of my death, and am full of my days.
 21:2	And behold, I am one hundred and seventy-five years old, and throughout all the days of my life I have remembered the Lord, and sought with all my heart to do His will, and to walk uprightly in all His ways.
 21:3	My soul has hated idols, <and I have despised those that served them, and I have given my heart and spirit> that I might observe to do the will of Him who created me.
 21:4	For He is the living God, and He is holy and faithful, and He is righteous beyond all, and there is with Him no accepting of (men's) persons and no accepting of gifts; for God is righteous, and executeth judgment on all those who transgress His commandments and despise His covenant.
@@ -1144,7 +1144,7 @@
 42:17	And Israel saw that if he did not send him with them, they should all perish by reason of the famine
 42:18	And Reuben said: 'Give him into my hand, and if I do not bring him back to thee, slay my two sons instead of his soul.'
 42:19	And he said unto him: 'He shall not go with thee.' And Judah came near and said: 'Send him with me, and if I do not bring him back to thee, let me bear the blame before thee all the days of my life.'
-42:20	And he sent him with them in the second year of this week on the [2172 A.m.] first day of the month, and they came to the land of Egypt with all those who went, and (they had) presents in their hands, stacte and almonds and terebinth nuts and pure honey.
+42:20	And he sent him with them in the second year of this week on the first day of the month, and they came to the land of Egypt with all those who went, and (they had) presents in their hands, stacte and almonds and terebinth nuts and pure honey.
 42:21	And they went and stood before Joseph, and he saw Benjamin his brother, and he knew him, and said unto them: 'Is this your youngest brother?' And they said unto him: 'It is he.' And he said 'The Lord be gracious to thee, my son!'
 42:22	And he sent him into his house and he brought forth Simeon unto them and he made a feast for them, and they presented to him the gift which they had brought in their hands.
 42:23	And they eat before him and he gave them all a portion, but the portion of Benjamin was seven times larger than that of any of theirs.
@@ -1249,7 +1249,7 @@
 47:7	And thy sister said unto her: 'Shall I go and call unto thee one of the Hebrew women to nurse and suckle this babe for thee?'
 47:8	And she said <unto her>: 'Go.' And she went and called thy mother Jochebed, and she gave her wages, and she nursed thee.
 47:9	And afterwards, when thou wast grown up, they brought thee unto the daughter of Pharaoh, and thou didst become her son, and Amram thy father taught thee writing, and after thou hadst completed three weeks they brought thee into the royal court.
-47:10	And thou wast three weeks of years at court until the time [2351-] when thou didst go forth from the royal court and didst see an Egyptian smiting thy friend who was of the children of Israel, and thou didst slay him and hide him in the sand.
+47:10	And thou wast three weeks of years at court until the time when thou didst go forth from the royal court and didst see an Egyptian smiting thy friend who was of the children of Israel, and thou didst slay him and hide him in the sand.
 47:11	And on the second day thou didst and two of the children of Israel striving together, and thou didst say to him who was doing the wrong: 'Why dost thou smite thy brother?'
 47:12	And he was angry and indignant, and said: 'Who made thee a prince and a judge over us? Thinkest thou to kill me as thou killedst the Egyptian yesterday?' And thou didst fear and flee on account of these words.
 48:1	And in the sixth year of the third week of the forty-ninth jubilee thou didst depart and dwell <in the land of Midian>, five weeks and one year. And thou didst return into Egypt in the second week in the second year in the fiftieth jubilee.

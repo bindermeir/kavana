@@ -1,7 +1,7 @@
 # ספר חנוך א פרקים 72-82
 # שכבה 6: התקופה ההלניסטית המוקדמת: קהלת, אסתר, שיר השירים, זכריה ט-יד, ישעיהו כד-כז, חנוך הקדום (בערך 330-200 לפנה"ס)
 # הנוסח המלא שרד רק בגעז (אתיופית). כאן: תרגום אנגלי של R.H. Charles (1917), נחלת הכלל. הוסרו חישובי שנים, הפניות והערות המתרגם.
-# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
+# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. סימנים אחרים של המתרגם ([ ], < >, ~ ~, ⌈ ⌉, † †) הם סימני ביקורת נוסח שלו (תוספת משוערת, שיבוש וכד'); אינם חלק מהטקסט העתיק ואין לבסס עליהם מסקנה. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
 72:1	The book of the courses of the luminaries of the heaven, the relations of each, according to their classes, their dominion and their seasons, according to their names and places of origin, and according to their months, which Uriel, the holy angel, who was with me, who is their guide, showed me; and he showed me all their laws exactly as they are, and how it is with regard to all the years of the world and unto eternity, till the new creation is accomplished which dureth till eternity.
 72:2	And this is the first law of the luminaries: the luminary the Sun has its rising in the eastern portals of the heaven, and its setting in the western portals of the heaven.
 72:3	And I saw six portals in which the sun rises, and six portals in which the sun sets: and the moon rises and sets in these portals, and the leaders of the stars and those whom they lead: six in the east and six in the west, and all following each other in accurately corresponding order: also many windows to the right and left of these portals.

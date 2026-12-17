@@ -1,7 +1,7 @@
 # ספר חנוך א פרקים 91-107
 # שכבה 7: המאה ה-2 לפנה"ס: דניאל, היובלים, חלקי חנוך המאוחרים, מגילת המקדש, מקצת מעשי התורה (בערך 200-100 לפנה"ס)
 # הנוסח המלא שרד רק בגעז (אתיופית). כאן: תרגום אנגלי של R.H. Charles (1917), נחלת הכלל. הוסרו חישובי שנים, הפניות והערות המתרגם.
-# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
+# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. סימנים אחרים של המתרגם ([ ], < >, ~ ~, ⌈ ⌉, † †) הם סימני ביקורת נוסח שלו (תוספת משוערת, שיבוש וכד'); אינם חלק מהטקסט העתיק ואין לבסס עליהם מסקנה. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
 92:1	The book written by Enoch--Enoch indeed wrote this complete doctrine of wisdom, (which is) praised of all men and a judge of all the earth for all my children who shall dwell on the earth. And for the future generations who shall observe uprightness and peace.
 92:2	Let not your spirit be troubled on account of the times; 
 For the Holy and Great One has appointed days for all things.

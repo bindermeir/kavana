@@ -1,7 +1,7 @@
 # ספר חנוך א פרקים 108-108
 # שכבה 8: שאר כתבי קומראן (כתבי העדה, הלוחות הקלנדריים ועוד) וחלקי חנוך שלא נמצאו בקומראן (בערך 150 לפנה"ס עד 68 לספירה)
 # הנוסח המלא שרד רק בגעז (אתיופית). כאן: תרגום אנגלי של R.H. Charles (1917), נחלת הכלל. הוסרו חישובי שנים, הפניות והערות המתרגם.
-# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
+# מילים בסוגריים עגולים ( ) הן השלמות של המתרגם לצורך התחביר. סימנים אחרים של המתרגם ([ ], < >, ~ ~, ⌈ ⌉, † †) הם סימני ביקורת נוסח שלו (תוספת משוערת, שיבוש וכד'); אינם חלק מהטקסט העתיק ואין לבסס עליהם מסקנה. השוואה לקטעים המקוריים מקומראן מומלצת היכן שקיימים.
 108:1	Another book which Enoch wrote for his son Methuselah and for those who will come after him, and keep the law in the last days.
 108:2	Ye who have done good shall wait for those days till an end is made of those who work evil; and an end of the might of the transgressors.
 108:3	And wait ye indeed till sin has passed away, for their names shall be blotted out of the book of life and out of the holy books, and their seed shall be destroyed for ever, and their spirits shall be slain, and they shall cry and make lamentation in a place that is a chaotic wilderness, and in the fire shall they burn; for there is no earth there.
