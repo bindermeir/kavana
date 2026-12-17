@@ -113,7 +113,8 @@ for L in LAYERS[:N]:
                 if u[0] == 'enoch' and not (u[1] <= c['chapter'] <= u[2]): continue
                 for v in c['verses']:
                     t = v['text']
-                    t = re.sub(r'\s*\[\d[\d\s\-–]*A\.\s?M\.?\]', '', t)          # Charles' Anno Mundi computations
+                    t = re.sub(r'\s*\[[\d\s,\-–()?]*(?:A\.\s?M\.?|Anno Mundi)?\s*\]', '', t)   # Charles' Anno Mundi computations / bare year ranges
+                    t = re.sub(r'\s*\d[\d\s,\-–()?]*(?:A\.\s?M\.?|Anno Mundi)\]?', '', t)        # same, with a missing opening bracket
                     t = re.sub(r'\s*\[\d+:\d+[a-z]?\]', '', t)                   # cross references
                     t = re.sub(r'\s*\((?:lit\.|i\.e\.|cf\.|Gr\.|Eth\.|or )[^)]*\)', '', t)  # translator notes
                     out.append(f'{c["chapter"]}:{v["verse"]}\t{t.strip()}')

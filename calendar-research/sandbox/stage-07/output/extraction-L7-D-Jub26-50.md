@@ -31,7 +31,7 @@
 
 | # | מראה מקום | ציטוט מדויק | רכיב הזמן | דרגה |
 |---|---|---|---|---|
-| 12 | 28:1 | "served him for Rachel his daughter one week" | "one week" לעבודה | מפורש (המילה). שבוע = שבע שנים? ראה #13 | 
+| 12 | 28:1 | "served him for Rachel his daughter one week" | "one week" לעבודה | מפורש (המילה). ראה #13 |
 | 13 | 28:2 | "And in the first year of the third week he said unto him: 'Give me my wife, for whom I have served thee seven years '" | "first year of the third week"; "seven years" צמוד ל"one week" של 28:1 | מפורש (שני הנתונים); משתמע (ש"one week" בפסוק 1 = "seven years" בפסוק 2 - נובע מהסמיכות, לא נאמר כהגדרה) |
 | 14 | 28:8 | "Let the seven days of the feast of this one pass by... that thou mayst serve me another seven years, that thou mayst pasture my sheep as thou didst in the former week." | "seven days of the feast"; "another seven years"; "the former week" | מפורש |
 | 15 | 28:9 | "And on the day when the seven days of the feast of Leah had passed... that he might serve him another seven years" | "seven days of the feast"; "seven years" | מפורש |
@@ -60,7 +60,7 @@
 | 33 | 29:7 | "And on the fifteenth of those days Jacob made a feast for Laban... and Jacob sware to Laban that day" | "the fifteenth of those days" - לא ברור אם יום 15 בחודש או היום ה-15 של תקופה | מפורש (המילים); עמום (ההפניה) |
 | 34 | 29:13 | "And he passed over the Jabbok in the ninth month, on the eleventh thereof. And on that day Esau, his brother, came to him" | חודש/יום | מפורש |
 | 35 | 29:14 | "And in the first year of the fifth week in this jubilee he crossed the Jordan" | שנה/שבוע/"this jubilee" | מפורש |
-| 36 | 29:16 | "And to his mother Rebecca also four times a year, between the times of the months, between ploughing and reaping, and between autumn and the rain (season) and between winter and spring" | חלוקת השנה לארבע; "times of the months"; צמדי עונות חקלאיות/אקלימיות. "(season)" - השלמת מתרגם | מפורש (ארבע פעמים; שמות הצמדים); שותק (תאריכים, ואם ארבעת הצמדים = ארבעת המועדים) |
+| 36 | 29:16 | "And to his mother Rebecca also four times a year, between the times of the months, between ploughing and reaping, and between autumn and the rain (season) and between winter and spring" | חלוקת השנה לארבע; "times of the months"; צמדי עונות חקלאיות/אקלימיות. "(season)" - השלמת מתרגם | מפורש (ארבע פעמים; שמות הצמדים); שותק (תאריכים, ואם הצמדים הם ארבעת המועדים) |
 | 37 | 29:20 | "Jacob sent all that he did send to his father and his mother from time to time" | "from time to time" | מפורש |
 
 ### פרק 30 (דינה ושכם)
@@ -92,7 +92,7 @@
 | # | מראה מקום | ציטוט מדויק | רכיב הזמן | דרגה |
 |---|---|---|---|---|
 | 52 | 32:1 | "And he abode that night at Bethel, and Levi dreamed" | לילה | מפורש |
-| 53 | 32:2 | "And Jacob rose early in the morning, on the fourteenth of this month, and he gave a tithe of all" | יום 14 של "this month" | מפורש (14); משתמע ("this month" = החודש השביעי של 31:3 - החודש האחרון שנזכר בשמו) |
+| 53 | 32:2 | "And Jacob rose early in the morning, on the fourteenth of this month, and he gave a tithe of all" | יום 14 של "this month" | מפורש (14); משתמע ("this month" = החודש השביעי של 31:3 - החודש האחרון שנזכר במספרו) |
 | 54 | 32:3 | "And in those days Rachel became pregnant with her son Benjamin." | "in those days" | מפורש |
 | 55 | 32:4 | "And on the fifteenth of this month, he brought to the altar fourteen oxen... twenty-eight rams, and forty-nine sheep, and seven lambs, and twenty-one kids of the goats as a burnt-offering" | יום 15; מספרי קורבנות | מפורש |
 | 56 | 32:6 | "for a thank-offering two oxen and four rams and four sheep, four he-goats, and two sheep of a year old, and two kids of the goats; and thus he did daily for seven days." | "daily for seven days"; "of a year old" | מפורש |
@@ -383,7 +383,7 @@
 5. **שנות הרעב:** 43:17 "this is the second year of the famine, and there are still five years"; 45:1 הירידה ב-"second year of the third week"; 42:1 תחילת הרעב "first year of the third week". (נרשם ללא חישוב.)
 6. **Benjamin:** 32:3 ההריון "in those days" (בחודש השביעי, לפי ההקשר) ו-32:33 לידה ב-eighth month - שניהם בתוך אותה "first of the sixth week". נרשם בלבד.
 
-### 2ו. ימי החודש בפרק 48-49 (יציאת מצרים)
+### 2ו. ימי החודש בפרקים 48-49 (יציאת מצרים)
 
 48:15 fourteenth, fifteenth, sixteenth, seventeenth, eighteenth (מסטמה אסור) -> 48:16 nineteenth (משוחרר) -> 48:18 fourteenth (נאסר, ביום שאילת הכלים) -> 49:1 fourteenth of the first month (הפסח), evening of the fifteenth -> 49:22 seven days -> 49:23 "on the shore of the sea ye completed it".
 
@@ -399,14 +399,14 @@
 |---|---|---|---|
 | ימי אבל על האב (עשו) | Gen_JE 27:41 "יקרבו ימי אבל אבי" (שכבה 1) | 26:35 "May the days of mourning for my father now come" | זהה בעיקרו; אין אורך בשניהם |
 | "ימים אחדים" אצל לבן | Gen_JE 27:44 "וישבת עמו ימים אחדים" | 27:3 "tarry with him a few days" | זהה |
-| הלינה בבית אל | Gen_JE 28:10-22 - אין תאריך (רק "כי בא השמש" לפי ההקשר; לא בדקתי 28:11 במלואו - ראה 28:22 בלבד) | 27:19 "first year of the second week in the forty-fourth jubilee... on the new moon of the first month" | ביובלים נוסף תאריך מלא; בשכבה 1 אין תאריך |
+| הלינה בבית אל | Gen_JE 28:11 "וילן שם כי בא השמש" - שקיעה, בלי תאריך | 27:19 "first year of the second week in the forty-fourth jubilee... on the new moon of the first month... for the sun had set" | השקיעה משותפת; ביובלים נוסף תאריך מלא |
 | נדר המעשר | Gen_JE 28:22 "וכל אשר תתן לי עשר אעשרנו לך" | 27:27 "I shall give the tenth to thee"; קיום ב-32:2 "fourteenth of this month" | ביובלים הנדר מקוים בתאריך; בשכבה 1 אין קיום מתוארך |
 | שבע שנות עבודה | Gen_JE 29:18, 29:20 "שבע שנים"; 29:27, 29:30 "עוד שבע שנים אחרות" | 28:1 "one week"; 28:2 "seven years"; 28:8-10 "another seven years" | ביובלים "week" מוצמד ל"seven years" |
-| "מלא שבע זאת" | Gen_JE 29:27-28 "מלא שבע זאת" (עיצורי: שבע). בניקוד (pointed/Gen_JE 29:27) "שְׁבֻעַ" | 28:8 "Let the seven days of the feast of this one pass by"; 28:9 "the seven days of the feast of Leah" | הנוסח העיצורי "שבע" דו-משמעי; היובלים (בתרגום) מפרשים "seven days of the feast"; הניקוד קורא "שְׁבֻעַ" (שבוע). מבחינת זמן התוצאה דומה, אך המונח שונה |
+| "מלא שבע זאת" | Gen_JE 29:27-28 "מלא שבע זאת" (עיצורי: שבע). בניקוד (pointed/Gen_JE 29:27) "שְׁבֻעַ" | 28:8 "Let the seven days of the feast of this one pass by"; 28:9 "the seven days of the feast of Leah" | הנוסח העיצורי "שבע" דו-משמעי; היובלים (בתרגום) קורא "seven days of the feast"; הניקוד קורא "שְׁבֻעַ" (שבוע). מבחינת זמן התוצאה דומה, אך המונח שונה |
 | קציר חטים / דודאים | Gen_JE 30:14 "בימי קציר חטים" | אין מקבילה בפרק 28 | ביובלים שותק |
 | לידת הבנים | Gen_JE 29:32-30:24 - אין תאריכים (לפי 30:25 "כאשר ילדה רחל את יוסף") | 28:11-24 - תאריך מלא לכל ילד | תוספת מלאה ביובלים |
 | משך השהות אצל לבן | Gen_JE 31:38, 31:41 "זה לי עשרים שנה... ארבע עשרה שנה בשתי בנתיך ושש שנים בצאנך" | אין "twenty years" במפורש; יש "one week" (28:1) ותאריכים: נישואים first year third week (28:2), בריחה seventh year fourth week (29:5) | ביובלים אין סכום; מסגרת בשבועות |
-| מרחק הצאן | (לא נמצא בבדיקה מקבילה מפורשת בגזירה; Gen_JE 30:36 לא נבדק) | 29:1 "a three days' journey" | - |
+| מרחק הצאן | Gen_JE 30:36 "וישם דרך שלשת ימים בינו ובין יעקב" | 29:1 "for they were distant from him a three days' journey" | זהה ("שלשת ימים"); ההקשר שונה מעט (בבראשית - הפרדת העדרים; ביובלים - הגזיזה) |
 | מרדף לבן | Gen_JE 31:22 "ביום השלישי"; 31:23 "דרך שבעת ימים" | 29:5 first month twenty-first -> third month thirteenth | שכבה 1: 3 ימים + 7 ימים; יובלים: תאריכים בחודשים 1 ו-3 |
 | מעבר יבק | Gen_JE 32:23 "ויקם בלילה הוא... ויעבר את מעבר יבק" | 29:13 "in the ninth month, on the eleventh thereof" | שכבה 1: "בלילה" בלבד; יובלים: תאריך |
 | טיהור והסרת אלהי הנכר | Gen_JE 35:2-4 - אין תאריך | 31:1 "on the new moon of the month" | יובלים מוסיף "new moon" |
@@ -421,7 +421,7 @@
 | יום הכפורים | Lev_P 16:29 "בחדש השביעי בעשור לחדש תענו את נפשתיכם"; 16:34 "אחת בשנה"; 16:15 "שעיר החטאת"; Lev_H 23:27 "בעשור לחדש השביעי הזה יום הכפרים"; Num_P 29:7; 29:11 "שעיר עזים אחד חטאת" | 34:18 "afflict themselves on the tenth of the seventh month... with a young goat on the tenth of the seventh month, once a year"; 34:19 "once a year" | תאריך זהה (10/7); "אחת בשנה" = "once a year"; עינוי ושעיר משותפים. ביובלים נוסף מקור היסטורי (בשורת יוסף); השם "יום הכפרים" לא מופיע במילים אלה |
 | גיל יצחק במותו | Gen_P 35:28 "ויהיו ימי יצחק מאת שנה ושמנים שנה"; 35:29 "זקן ושבע ימים" | 36:18 "one hundred and eighty years old. He completed twenty-five weeks and five years" | 180 זהה; ביובלים נוסף ניסוח בשבועות |
 | מלכי אדום | Gen_P 36:31 "ואלה המלכים אשר מלכו בארץ אדום לפני מלך מלך לבני ישראל" | 38:15-23 | בשניהם אין שנות מלכות |
-| יוסף בן 17 | Gen_P 37:2 "יוסף בן שבע עשרה שנה" (רעה צאן) | 39:2 "seventeen years old when they took him down into the land of Egypt" | המספר זהה; ההקשר שונה (רועה / ירידה למצרים) |
+| יוסף בן 17 | Gen_P 37:2 "יוסף בן שבע עשרה שנה" (רועה צאן) | 39:2 "seventeen years old when they took him down into the land of Egypt" | המספר זהה; ההקשר שונה (רועה / ירידה למצרים) |
 | אשת פוטיפר | Gen_JE 39:10 "יום יום" | 39:8 "for a year" | "יום יום" -> "a year" |
 | שנתיים בכלא | Gen_JE 41:1 "ויהי מקץ שנתים ימים" | 39:14 "he remained there two years"; 46:3 "three years in prison" | 39:14 תואם; 46:3 שונה (סתירה פנימית) |
 | ימים במשמר | Gen_JE 40:4 "ויהיו ימים במשמר" | 39:14-17 - אין משך | ביובלים שותק |
@@ -442,7 +442,7 @@
 | הסתרת משה | Exod_JE 2:2 "ותצפנהו שלשה ירחים" | 47:4 "thy mother hid thee for three months"; 47:3 "seven months"; 47:4 "seven days" | 3 חודשים זהה; 7 חודשים ו-7 ימים - תוספת |
 | משה מכה את המצרי ו"ביום השני" | Exod_JE 2:11 "ויהי בימים ההם ויגדל משה"; 2:13 "ויצא ביום השני" | 47:10 "three weeks of years at court"; 47:11 "on the second day" | "ביום השני" זהה; "בימים ההם ויגדל" -> "three weeks of years" |
 | מדין | Exod_JE 2:15 "וישב בארץ מדין" - אין משך | 48:1 "five weeks and one year" | תוספת משך |
-| גיל משה מול פרעה | Exod_P 7:7 "ומשה בן שמנים שנה" | 48:1 - תאריכי יציאה ושיבה, בלי גיל | לא נאמר גיל במפורש ביובלים (חישוב לא נעשה) |
+| גיל משה מול פרעה | Exod_P 7:7 "ומשה בן שמנים שנה" | 48:1 - תאריכי יציאה ושיבה, בלי גיל | ביובלים לא נאמר גיל במפורש (לא חושב) |
 | המפגש "במלון" | Exod_JE 4:24 "ויהי בדרך במלון ויפגשהו יהוה ויבקש המיתו" | 48:2-3 "prince Mastêmâ... <on the way when thou didst meet him at the lodging-place>" | אין נתון זמן באף אחד |
 | מכת בכורות | Exod_JE 12:29 "ויהי בחצי הלילה... מבכר פרעה... עד בכור השבי אשר בבית הבור" | 49:2 "on this night... from the first-born of Pharaoh to the first-born of the captive maid-servant in the mill" | "חצי הלילה" לא מופיע ביובלים; "this night" |
 | שאילת כלים | Exod_JE 12:35 "וישאלו ממצרים כלי כסף וכלי זהב ושמלת" | 48:18 "on the fourteenth... on the day when they asked the Egyptians for vessels" | ביובלים תאריך (14) |
@@ -477,7 +477,7 @@
 ### 3ב. סיכום מבני של ההשוואה (עובדות בלבד)
 
 1. אירועים שבשכבה 1 הם ללא תאריך (בית אל, לידות, מרדף לבן, יבק, מות דבורה, לידת בנימין, זבח באר שבע) מקבלים ביובלים תאריך של יום/חודש, ולעתים שנה/שבוע/יובל.
-2. מספרי גיל ומשך שמופיעים ב-P (180, 17, 30, 130, 147) וב-JE (110, 7+7, "שנתים", "שלשה ירחים") חוזרים ביובלים כמעט בלי שינוי, ונוספים להם ניסוחים ב"weeks" או ב"jubilees".
+2. מספרי גיל ומשך שמופיעים ב-P (180, 17, 30, 130, 147) וב-JE (110, 7+7, "שנתים", "שלשה ירחים", "שלשת ימים") חוזרים ביובלים כמעט בלי שינוי, ונוספים להם ניסוחים ב"weeks" או ב"jubilees".
 3. שלושה חוקים פולחניים שבשכבה 4 יש להם תאריך בחודש (יום הכפורים 10/7; חג החודש השביעי 15/7 + "יום שמיני"; פסח 14/1) מקבלים ביובלים אירוע מכונן בימי האבות או ביציאה, באותם תאריכים בדיוק.
 4. חג הביכורים: בשכבות 1-4 הוא מוגדר בספירה (שבועות/חמישים יום); ביובלים 44:4 הוא נזכר בתוך החודש השלישי, בלי ספירה.
 
@@ -487,7 +487,7 @@
 
 | מונח (אנגלית, כפי שבטקסט) | מקומות | העמימות |
 |---|---|---|
-| "week" | 26:1, 27:19, 28:1-2, 28:8 ("the former week"), 29:5, 29:14, 30:1 ועוד | בחלק שלי משמש גם לשבוע של שבע שנים (28:1 צמוד ל"seven years" ב-28:2) וגם ל"seven days of the feast" (28:8 - כאן המילה "week" לא מופיעה). הטקסט לא מגדיר. בחירה של המתרגם: "week" / "weeks of years" / "year-weeks" (50:4) - ייתכן שזה אותו מונח בגעז, וייתכן שלא |
+| "week" | 26:1, 27:19, 28:1-2, 28:8 ("the former week"), 29:5, 29:14, 30:1 ועוד | בחלק שלי משמש לשבוע של שבע שנים (28:1 צמוד ל"seven years" ב-28:2). "seven days of the feast" (28:8) לא משתמש במילה "week". הטקסט לא מגדיר. בחירה של המתרגם: "week" / "weeks of years" / "year-weeks" (50:4) - ייתכן שזה אותו מונח בגעז, וייתכן שלא |
 | "weeks of years" / "year-weeks" | 46:1, 47:10, 50:4 | מופיע לצד "week" בלבד (47:9 "three weeks" לעומת 47:10 "three weeks of years") - חוסר עקביות בתוך שני פסוקים |
 | "jubilee" | 27:19, 29:14, 34:1, 35:1, 35:27, 45:13, 46:8-9, 47:1, 48:1, 50:2-5 | אורך היובל בשנים **אינו נאמר** בחלק שלי. הצמידות "three jubilees, one hundred and forty-seven years" (45:13) ו"three jubilees and one week and one year old" (35:27) מאפשרת היסק, אך לא עשיתי אותו. 50:2 "jubilee years in the sabbaths of years" |
 | "new moon" | 27:19, 28:14, 28:24, 31:1, 31:3, 33:1, 44:1, 45:1 | בחירת מתרגם. לא ברור אם המקור מציין מופע ירחי או פשוט "ראש החודש/היום הראשון". 42:20 משתמש ב-"first day of the month" - ניסוח שונה. בחלק שלי הירח עצמו לא מתואר ולא נקשר לחישוב |
@@ -502,15 +502,15 @@
 | "harvest festival of the first-fruits" | 44:4 | שם חג; היום לא נאמר |
 | "between the evenings" | 49:10-11 | מוגדר בטקסט עצמו כ"from the third part of the day to the third part of the night" |
 | "third part of the day/night"; "portions of the day" | 49:10, 49:12, 49:19 | שיטת שלישים; לא ברור אם "day" כולל את הלילה. 49:19 מצמיד "evening", "sunset", "third part of the day" |
-| "the day of its fixed time" / "its appointed season" / "in its season" | 49:1, 49:9-10, 49:14-16 | כנראה תרגומים שונים למונח אחד או יותר; לא ניתן לדעת מהאנגלית |
+| "the day of its fixed time" / "its appointed season" / "in its season" | 49:1, 49:9-10, 49:14-16 | אולי תרגומים שונים למונח אחד או יותר; לא ניתן לדעת מהאנגלית |
 | "the day of its days" | 49:22 | עמום |
 | "laws of the seasons" / "the seasons according to the division of their days" / "division of the days" | 50:13; 33:16 "law of seasons and of days" | מונח-על לכל הספר; לא מוגדר בחלק שלי |
 | "Sabbaths of the land" / "sabbaths of years" / "jubilee years" | 50:2-3 | "the year thereof have I not told thee" - השנה של היובל לא נמסרה |
 | "heavenly tablets" | 28:6, 30:9, 30:19-20, 30:22, 31:32, 32:10, 32:15, 32:28, 33:10, 49:8, 50:13 ("the tablets") | מקור החוקים המתוארכים (מעשר שני, Addition, פסח). לא מונח זמן, אבל המסגרת של חוקי הזמן |
 | "for days and for Sabbaths" | 50:10 | "days" = ימים רגילים? עמום |
-| "the eighth year" | 45:9 | שנה שמינית לרעב/לשבוע? הטקסט צמוד ל"years of the famine were accomplished" |
+| "the eighth year" | 45:9 | שנה שמינית לרעב? הטקסט צמוד ל"years of the famine were accomplished" |
 | "Sin[ai]" | 50:1 | השלמה בסוגריים מרובעים; הכותרת מגדירה רק סוגריים עגולים. "between Elim and Sinai" תואם "מדבר סין" ב-Exod_P 16:1 |
-| סימני עריכה לא מוגדרים | "< >" (26:22, 27:20, 42:4, 44:20, 44:21, 47:8, 48:1, 48:2, 48:5); "[ ]" (25:19 מחוץ לחלק; 30:16, 31:18, 33:3, 34:4, 34:13, 35:13, 35:16, 38:15, 39:5, 40:11, 44:4, 50:1); "~ ~" (26:10) | הכותרת מגדירה רק ( ). משמעות שאר הסימנים לא נאמרת בקורפוס - לא בסיסתי עליהם מסקנה |
+| סימני עריכה לא מוגדרים | "< >" (26:22, 27:20, 42:4, 44:20, 44:21, 47:8, 48:1, 48:2, 48:5); "[ ]" (30:16, 31:18, 33:3, 34:4, 34:13, 35:13, 35:16, 38:15, 39:5, 40:11, 42:20, 44:4, 47:10, 50:1); "~ ~" (26:10) | הכותרת מגדירה רק ( ). משמעות שאר הסימנים לא נאמרת בקורפוס - לא ביססתי עליהם מסקנה |
 | "(not)" | 45:10 | השלמת מתרגם שהופכת את המשמעות (הנהר לא הציף בשנות הרעב). ללא ההשלמה המשפט סותר את עצמו |
 
 ---
@@ -519,7 +519,7 @@
 
 1. **שאריות של חישובי מתרגם בטקסט עצמו.** הכותרת (שורה 3) אומרת "הוסרו חישובי שנים". למרות זאת נשארו: 42:20 "[2172 A.m.]" ו-47:10 "[2351-]". אלה אינם חלק מהטקסט העתיק. אני מזהה אותם כשנות עולם שחישב המתרגם; הזיהוי הזה ("A.m." = anno mundi) הוא ידע חיצוני. לא השתמשתי בהם.
 2. **אורך היובל.** אני "יודע" ש-jubilee ביובלים = 49 שנים ו-week = 7 שנים. **בחלק שלי זה לא מוגדר.** הצמידויות (28:1-2; 45:13; 35:27 מול 35:6; 36:18) מאפשרות להסיק, אבל לא חישבתי ולא הנחתי.
-3. **לוח של 364 יום ביובלים.** אני מכיר את הטענה שספר היובלים מחייב שנה של 364 יום ושהחגים נופלים תמיד באותו יום בשבוע. בחלק שלי יש רק "the number of the days of the year" (32:29) בלי מספר. המספר 364 מופיע בקורפוס רק ב-1Enoch_72-82 (שכבה 6). ייתכן שהוא מופיע בפרקים 1-25 (חלק של חוקר אחר) - לא בדקתי.
+3. **לוח של 364 יום ביובלים.** אני מכיר את הטענה שספר היובלים מחייב שנה של 364 יום ושהחגים נופלים תמיד באותו יום בשבוע. בחלק שלי יש רק "the number of the days of the year" (32:29) בלי מספר. המספר 364 מופיע בקורפוס שבדקתי רק ב-1Enoch_72-82 (שכבה 6). ייתכן שהוא מופיע בפרקים 1-25 (חלק של חוקר אחר) - לא בדקתי.
 4. **"Addition" = שמיני עצרת; "harvest festival of the first-fruits" = שבועות; "tenth of the seventh month" = יום הכפורים.** השמות "שמיני עצרת", "שבועות", ו-"יום הכפורים" כשם של יום זה אינם מופיעים בחלק שלי. הזיהוי נעשה בסעיף 3 רק על בסיס תאריכים ותוכן משותף שמופיעים בקורפוס (Lev_H 23:27, 23:36; Num_P 29:35; Exod_JE 34:22), ולא על בסיס שם.
 5. **תאריך חג הביכורים ביובלים (יום 15 בחודש השלישי).** אני "יודע" מתוך ספרות מחקרית שהיובלים מציב את חג השבועות ב-15 בחודש השלישי. **בחלק שלי זה לא כתוב**: 44:4 נמצא בין "seventh" (44:1) ל-"sixteenth" (44:5) בלי יום. גם 28:15 (לידת יהודה ב-15 בחודש השלישי) אינו נקשר בטקסט לחג. לא השתמשתי בזה.
 6. **שמות חודשים.** אני מכיר שמות כמו ניסן/תשרי/אביב. **בחלק שלי אין אף שם חודש**, רק מספרים סודרים ("first month" עד "eleventh month").
