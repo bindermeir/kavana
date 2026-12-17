@@ -33,10 +33,10 @@
 | 7 | 85:1; 85:3 | "And after this I saw another dream"; "Before I took thy mother Edna, I saw in a vision on my bed" | אנגלית | - | רצף חלומות; תיארוך יחסי | [א] |
 | 8 | 85:7 | "and from that time onward she cried no more" | אנגלית | - | "from that time onward" | [א] (גבולי) |
 | 9 | 86:1; 86:3 | "behold a star fell from heaven, and it arose and eat and pastured amongst those oxen"; "I saw many stars descend and cast themselves down from heaven to that first star" | אנגלית | - | כוכבים כדמויות בחזון ("first star"). | [א] כוכבים. [ג] אין קשר לזמן (גבולי) |
-| 10 | 88:1; 88:3; 90:21; 90:24 | "he seized that first star which had fallen from the heaven, and bound it hand and foot"; "took all the great stars whose privy members were like those of horses"; "beginning with the first star which led the way, all the stars"; "And the judgement was held first over the stars, and they were judged and found guilty" | אנגלית | - | כוכבים נשפטים "first" (סדר במשפט). | [א] הסדר במשפט. [ג] **אין כאן עבירה הקשורה לזמני זריחה** (השוו שכבה 6, 18:15; ראו 4ב) |
+| 10 | 88:1; 88:3; 90:21; 90:24 | "he seized that first star which had fallen from the heaven, and bound it hand and foot"; "took all the great stars whose privy members were like those of horses"; "beginning with the first star which led the way, all the stars"; "And the judgement was held first over the stars, and they were judged and found guilty" | אנגלית | - | כוכבים נשפטים "first" (סדר במשפט). | [א] הסדר במשפט. [ג] **אין כאן עבירה הקשורה לזמני זריחה** (השוו שכבה 6, 18:15; ראו 4א.9) |
 | 11 | 87:2; 90:21; 90:31 | "four went forth from that place and three with them"; "the seven first white ones"; "those three who were clothed in white" | אנגלית | - | מספרים 4, 3, 7 | [א] המספרים. [ג] אין יחידת זמן (גבולי) |
 | 12 | 89:2 | "a lofty roof, with seven water torrents thereon" | אנגלית | - | המספר 7. השוו 4Q206 f4i:16 (רשומה 118) | [א] המספר. [ג] אין זמן (גבולי) |
-| 13 | 89:7-8 | "till those water torrents were removed from that high roof ... till the earth became visible; but that vessel settled on the earth, and the darkness retired and light appeared." | אנגלית | - | חושך ואחריו אור בסוף המבול. | [א] [ג] **אין משך למבול בפרק 89** (השוו 106:15, רשומה 85) |
+| 13 | 89:7-8 | "till those water torrents were removed from that high roof ... till the earth became visible; but that vessel settled on the earth, and the darkness retired and light appeared." | אנגלית | - | חושך ואחריו אור בסוף המבול. | [א] [ג] **אין משך למבול בפרק 89** (השוו 106:15, רשומה 86) |
 | 14 | 89:12-14 | "that sheep begat twelve sheep"; "the Lord brought the eleven sheep" | אנגלית | - | 12, 11 (ספירה) | [א]. [ג] אין זמן (גבולי) |
 | 15 | 89:37 | "I saw till all the great sheep perished and little ones arose in their place" | אנגלית | - | חילוף דור | [ב] "little ones arose in their place" מתאר דור חדש. המילה "generation" לא כתובה |
 | 16 | 89:41 | "And sometimes their eyes were opened, and sometimes blinded" | אנגלית | - | פרקי זמן מתחלפים בלי מספר | [א] החילוף. [ג] אורכם |
@@ -53,7 +53,7 @@
 | 27 | 90:5 | "And I saw until that twenty-three had undertaken the pasturing and completed in their several periods fifty-eight times." | אנגלית | - | **23 רועים; "fifty-eight times"** | [א] המספרים. [ג] **"fifty-eight times" לא מוסבר; לא נאמר במפורש למה הוא מתייחס** |
 | 28 | 90:17 | "the destruction which those twelve last shepherds had wrought, and showed that they had destroyed much more than their predecessors" | אנגלית | - | **12 הרועים האחרונים** | [א] |
 | 29 | 90:22; 90:25 | "Take those seventy shepherds to whom I delivered the sheep"; "And those seventy shepherds were judged and found guilty" | אנגלית | - | 70 בסוף הסדרה | [א] |
-| 30 | 90:20 | "the other took the sealed books and opened those books before the Lord of the sheep" | אנגלית | - | פתיחת הספרים במשפט. השוו 4Q530 f2ii:18 (רשומה 159) | [א] [ג] זמן (גבולי) |
+| 30 | 90:20 | "the other took the sealed books and opened those books before the Lord of the sheep" | אנגלית | - | פתיחת הספרים במשפט. השוו 4Q530 f2ii:18 (רשומה 156) | [א] [ג] זמן (גבולי) |
 | 31 | 90:26 | "And I saw at that time how a like abyss was opened" | אנגלית | - | "at that time" | [א] |
 | 32 | 90:28-29 | "they folded up that old house"; "the Lord of the sheep brought a new house greater and loftier than that first" | אנגלית | - | ישן/חדש, "first" | [א] [ג] זמן (גבולי) |
 | 33 | 90:37 | "all the beasts of the field and all the birds of the air feared him and made petition to him all the time" | אנגלית | - | "all the time" | [א] |
@@ -65,13 +65,13 @@
 
 | # | מראה מקום | ציטוט מדויק | שפה | נראה/הושלם | רכיב הזמן | דרגה |
 |---|---|---|---|---|---|---|
-| 37 | 92:1 | "for all my children who shall dwell on the earth. And for the future generations who shall observe uprightness and peace." | אנגלית | - | "future generations". השוו 4Q212 f1ii:24 (רשומה 137) | [א] |
-| 38 | 92:2 | "Let not your spirit be troubled on account of the times; / For the Holy and Great One has appointed days for all things." | אנגלית | - | **"the times"; "appointed days for all things"** | [א]. השוו 4Q212 f1ii:25-26 (רשומה 138): **שני מונחי הזמן הושלמו בארמית** |
+| 37 | 92:1 | "for all my children who shall dwell on the earth. And for the future generations who shall observe uprightness and peace." | אנגלית | - | "future generations". השוו 4Q212 f1ii:24 (רשומה 128) | [א] |
+| 38 | 92:2 | "Let not your spirit be troubled on account of the times; / For the Holy and Great One has appointed days for all things." | אנגלית | - | **"the times"; "appointed days for all things"** | [א]. השוו 4Q212 f1ii:25-26 (רשומה 129): **שני מונחי הזמן הושלמו בארמית** |
 | 39 | 92:3; 91:10 | "And the righteous one shall arise from sleep"; "And the righteous shall arise from their sleep" | אנגלית | - | שינה כתקופת המתנה (גבולי) | [ב] |
 | 40 | 92:5 | "And sin shall perish in darkness for ever, / And shall no more be seen from that day for evermore." | אנגלית | - | "from that day for evermore" | [א] |
 | 41 | 91:5-7 | "violence must increase on the earth"; "And unrighteousness shall again be consummated on the earth ... shall prevail in a twofold degree"; "A great chastisement shall come from heaven" | אנגלית | - | שלבים: עלייה, סוף, חזרה "again", "twofold" | [ב] רצף של שלבים. [ג] אין משך |
 | 42 | 91:8 | "In those days violence shall be cut off from its roots" | אנגלית | - | "In those days" | [א] |
-| 43 | 91:11 | "And after that the roots of unrighteousness shall be cut off, and the sinners shall be destroyed by the sword" | אנגלית | - | "after that". **בארמית (4Q212 f1iv:14) הקטע המקביל עומד אחרי סוף השבוע השביעי** (רשומה 145) | [א] |
+| 43 | 91:11 | "And after that the roots of unrighteousness shall be cut off, and the sinners shall be destroyed by the sword" | אנגלית | - | "after that". **בארמית (4Q212 f1iv:14) הקטע המקביל עומד אחרי סוף השבוע השביעי** (רשומה 137) | [א] |
 | 44 | 91:18 | "That ye may know what will come to pass." | אנגלית | - | עתיד (גבולי) | [א] |
 | 45 | 93:1 | "According to that which appeared to me in the heavenly vision, / And which I have known through the word of the holy angels, / And have learnt from the heavenly tablets." | אנגלית | - | מקור הידע על רצף הזמנים: "heavenly tablets" | [א] [ג] זמן (גבולי) |
 | 46 | 93:3 | "'I was born the seventh in the first week, / While judgement and righteousness still endured." | אנגלית | - | **"first week"**; "the seventh" | [א] "week" כיחידה של היסטוריה. [ג] **הטקסט לא אומר ממה מורכב "week"** (ימים? דורות? שנים?) |
@@ -82,7 +82,7 @@
 | 51 | 93:8 | "And after that in the sixth week all who live in it shall be blinded ... And in it a man shall ascend; / And at its close the house of dominion shall be burnt with fire" | אנגלית | - | שבוע 6; "in it" ו-"at its close" | [א] |
 | 52 | 93:9-10 | "And after that in the seventh week shall an apostate generation arise"; "And at its close shall be elected / The elect righteous of the eternal plant of righteousness, / To receive sevenfold instruction concerning all His creation." | אנגלית | - | שבוע 7; "at its close"; "sevenfold" | [א] |
 | 53 | 93:13 | "who is there of all men that could know what is the breadth and the length of the earth, and to whom has been shown the measure of all of them?" | אנגלית | - | מדידה (מרחב, לא זמן) | [א] [ג] זמן (גבולי) |
-| 54 | 93:14 | "Or is there any one who could discern the length of the heaven and how great is its height, and upon what it is founded, and how great is the number of the stars, and where all the luminaries rest?" | אנגלית | - | **"the number of the stars"; "where all the luminaries rest"**: מספר ומקום של גרמי השמיים, כידע שאיש לא יכול להשיג | [א] [ג] זמן. השוו 4Q212 f1v (רשומות 152-153) |
+| 54 | 93:14 | "Or is there any one who could discern the length of the heaven and how great is its height, and upon what it is founded, and how great is the number of the stars, and where all the luminaries rest?" | אנגלית | - | **"the number of the stars"; "where all the luminaries rest"**: מספר ומקום של גרמי השמיים, כידע שאיש לא יכול להשיג | [א] [ג] זמן. השוו 4Q212 f1v (רשומות 144-145) |
 | 55 | 91:12 | "And after that there shall be another, the eighth week, that of righteousness, / And a sword shall be given to it" | אנגלית | - | שבוע 8 | [א] |
 | 56 | 91:13 | "And at its close they shall acquire houses through their righteousness, / And a house shall be built for the Great King in glory for evermore, And all mankind shall look to the path of uprightness. And after that, in the ninth week, the righteous judgement shall be revealed to the whole world," | אנגלית | - | סוף שבוע 8; **שבוע 9** (באותה שורה, בלי התווית 91:14) | [א] |
 | 57 | 91:15 | "And after this, in the tenth week in the seventh part, / There shall be the great eternal judgement, / In which He will execute vengeance amongst the angels." | אנגלית | - | **שבוע 10, "in the seventh part"**: חלוקה פנימית של "week" | [א] "seventh part". [ב] "seventh part" מרמז שלשבוע יש לפחות 7 חלקים. [ג] מה החלקים |
@@ -110,11 +110,11 @@
 | 79 | 104:5 | "Ye shall not have to hide on the day of the great judgement" | אנגלית | - | "day of ..." | [א] |
 | 80 | 104:7 | "nevertheless they shall write down all your sins every day." | אנגלית | - | רישום יומי | [א] |
 | 81 | 104:8 | "And now I show unto you that light and darkness, day and night, see all your sins." | אנגלית | - | **"day and night"** (היום לפני הלילה) | [א] |
-| 82 | 106:1 (שורה 459) | "And after some days my son Methuselah took a wife for his son Lamech, and she became pregnant by him and bore a son." | אנגלית | - | "after some days" | [א] [ג] כמה ימים. השוו 4Q204 f5i:26 (רשומה 112) |
+| 82 | 106:1 (שורה 459) | "And after some days my son Methuselah took a wife for his son Lamech, and she became pregnant by him and bore a son." | אנגלית | - | "after some days" | [א] [ג] כמה ימים. השוו 4Q204 f5i:26 (רשומה 109) |
 | 83 | 106:2; 106:5; 106:10 | "when he opened his eyes, he lighted up the whole house like the sun"; "his eyes are as the rays of the sun"; "his eyes are like the rays of the sun" | אנגלית | - | השמש כדימוי | [א] [ג] זמן (גבולי) |
 | 84 | 106:6; 106:18 | "I fear that in his days a wonder may be wrought on the earth"; "which shall be consummated on the earth in his days" | אנגלית | - | "in his days" | [א] |
-| 85 | 106:13 | "in the generation of my father Jared some of the angels of heaven transgressed the word of the Lord" | אנגלית | - | **"in the generation of my father Jared"** | [א]. השוו 4Q204 f5ii:17 (רשומה 114): בארמית הנראית "ביומי ירד" |
-| 86 | 106:15 | "Yea, there shall come a great destruction over the whole earth, and there shall be a deluge and a great destruction for one year." | אנגלית | - | **המבול: "for one year"** (המופע היחיד של "year" בשני הקבצים) | [א]. **בארמית (4Q204 f5ii:20) "[על שנה חדה" הושלם כולו** |
+| 85 | 106:13 | "in the generation of my father Jared some of the angels of heaven transgressed the word of the Lord" | אנגלית | - | **"in the generation of my father Jared"** | [א]. השוו 4Q204 f5ii:17 (רשומה 111): בארמית הנראית "ביומי ירד" |
+| 86 | 106:15 | "Yea, there shall come a great destruction over the whole earth, and there shall be a deluge and a great destruction for one year." | אנגלית | - | **המבול: "for one year"** (המופע היחיד של "year" בשני הקבצים) | [א]. **בארמית (4Q204 f5ii:20, רשומה 112) "[על שנה חדה" הושלם כולו** |
 | 87 | 106:19; 107:1 | "for I know the mysteries of the holy ones ... and I have read (them) in the heavenly tablets"; "And I saw written on them that generation upon generation shall transgress, till a generation of righteousness arises" | אנגלית | - | "heavenly tablets"; "generation upon generation"; "till" | [א] |
 | 88 | 103:2 | "I know a mystery / And have read the heavenly tablets, / And have seen the holy books" | אנגלית | - | "heavenly tablets" (גבולי) | [א] [ג] זמן |
 
@@ -189,7 +189,7 @@
 | 153 | 4Q530 f2ii+6_12(?):6; :16 | "[ו][אמר ההיה גברוא אנה ב]חלמ׳י הוית חזא בליליא דן"; "אף" / "אנה חזית בחלמ׳י בליליא דן" | ארמית | חלקי. **"חלמ׳י הוית חזא בליליא דן" ו"חזית בחלמ׳י בליליא דן" נראים** | **"בליליא דן"** (פעמיים) | [א] |
 | 154 | 4Q530 f2ii+6_12(?):7-8 | "[גנת][ה רבה הות נציבה ב][כל מיני עעין ו]ל[׳ה] הוא גננין והוא משקין" / "[כל עע ב][גנת][ה דא כל יומין ו][שר]שין רברבין" | ארמית | "כל יומין" **הושלם** | "כל יומין" | [ג] |
 | 155 | 4Q530 f2ii+6_12(?):17 | "[מאה מ]אין ל׳ה משמשין אלף אלפין ל׳ה" | ארמית | חלקי ("אין ל׳ה משמשין אלף אלפין" נראה; "מאה" הושלם) | ספירה (משרתים) | [א] [ג] זמן (גבולי) |
-| 156 | 4Q530 f2ii+6_12(?):18 | "וארו [ספ]רין פתיחו ודין אמיר ׃׃" | ארמית | חלקי ("רין פתיחו" נראה) | ספרים נפתחים במשפט (השוו 90:20) | [ג] זמן (גבולי) |
+| 156 | 4Q530 f2ii+6_12(?):18 | "וארו [ספ]רין פתיחו ודין אמיר ׃׃" | ארמית | חלקי ("רין פתיחו" נראה) | ספרים נפתחים במשפט (השוו 90:20, רשומה 30) | [ג] זמן (גבולי) |
 | 157 | 4Q530 f7ii:7 | "לתנא ולכה תנינות למהוי׳ך פש[ר][א" | ארמית | **"ולכה תנינות" נראה** | "תנינות" = פעם שנייה | [ב] (גבולי) |
 | 158 | 4Q530 f7ii:4-5 | "כעלעולין ופרח בידו׳הי כעל כנש[ר ל][מדנח ארע][א ו][עבר עלא מן]" / "חלד וחלף לשהוין מדברא רבא" | ארמית | "למדנח" הושלם; "חלד וחלף לשהוין" נראה | כיוון (מזרח, הושלם) | [ג] זמן (גבולי) |
 | 159 | 4Q531 f2+3:1-7 | "[◦] שהרא [◦]"; "[◦ כול די] ארעא עבדת"; "[◦] וכול עוף שמים"; "[◦ ו][עם] עשב זרע ארעא וכול דגנא וכול אילניא" | ארמית | **"שהרא" נראה** | הירח ברשימה של מעשי בריאה | [א] "שהרא". [ג] אין זמן |
