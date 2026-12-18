@@ -1,0 +1,3 @@
+corpus/layer-10/lxx-apocrypha/3Mac_LXX.txt
+corpus/layer-10/lxx-apocrypha/4Mac_LXX.txt
+corpus/layer-10/lxx-apocrypha/1Esdr_LXX.txt

@@ -1,0 +1,12 @@
+corpus/layer-10/lxx-apocrypha/TobBA_LXX.txt
+corpus/layer-10/lxx-apocrypha/TobS_LXX.txt
+corpus/layer-10/lxx-apocrypha/Jdt_LXX.txt
+corpus/layer-10/lxx-apocrypha/Wis_LXX.txt
+corpus/layer-10/lxx-apocrypha/Bar_LXX.txt
+corpus/layer-10/lxx-apocrypha/EpJer_LXX.txt
+corpus/layer-10/lxx-apocrypha/PsSol_LXX.txt
+corpus/layer-10/lxx-apocrypha/Od_LXX.txt
+corpus/layer-10/lxx-apocrypha/SusOG_LXX.txt
+corpus/layer-10/lxx-apocrypha/SusTh_LXX.txt
+corpus/layer-10/lxx-apocrypha/BelOG_LXX.txt
+corpus/layer-10/lxx-apocrypha/BelTh_LXX.txt

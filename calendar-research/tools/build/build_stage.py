@@ -173,6 +173,19 @@ for L in LAYERS[:N]:
                        'מספור הפרקים והפסוקים לפי המהדורה, ועלול להיות שונה מהמסורה (במיוחד בתהלים, בירמיהו, בשמות לה-מ ובאסתר). ספרים שאינם במקרא העברי (ספרים חיצוניים) לא נכללו. פורמט: פרק:פסוק<TAB>טקסט.')
                 write(f'{ld}/lxx/{b}_LXX.txt', hdr, lines)
                 manifest.append((L['n'], f'{heb} - תרגום השבעים', f'layer-{L["n"]}/lxx/{b}_LXX.txt', len(lines)))
+        elif u[0] == 'lxx_apoc':
+            AP = [('Sir','חכמת בן סירא'),('1Mac','מקבים א'),('2Mac','מקבים ב'),('3Mac','מקבים ג'),('4Mac','מקבים ד'),('1Esdr','עזרא א׳ היווני (Esdras A)'),
+                  ('TobBA','טוביה (נוסח BA)'),('TobS','טוביה (נוסח S)'),('Jdt','יהודית'),('Wis','חכמת שלמה'),('Bar','ברוך'),('EpJer','איגרת ירמיהו'),
+                  ('PsSol','מזמורי שלמה'),('Od','אודות (שירות)'),('SusOG','שושנה (התרגום הישן)'),('SusTh','שושנה (נוסח תאודוטיון)'),
+                  ('BelOG','בל והדרקון (התרגום הישן)'),('BelTh','בל והדרקון (נוסח תאודוטיון)')]
+            for b, heb in AP:
+                lines = open(f'{ROOT}/_work/lxx/{b}.txt', encoding='utf8').read().rstrip('\n').split('\n')
+                hdr = (f'# {heb} - יוונית (תרגום השבעים)\n# שכבה {L["n"]}: {L["title"]} ({L["dating"]})\n'
+                       '# ספר שאינו במקרא העברי ונשמר בקובץ היווני. מהדורת Rahlfs (1935), קובץ eliranwong/LXX-Rahlfs-1935 (CC BY-NC-SA 4.0); תגי הדקדוק הוסרו. '
+                       'חלק מהספרים הם תרגום ממקור עברי או ארמי שאבד, וחלקם נכתבו ביוונית; הטקסט עצמו אינו אומר תמיד מה המקרה. קטעים עבריים/ארמיים של בן סירא (2Q18) וטוביה (4Q196-4Q200) נמצאים בשכבה 8. '
+                       'מספור לפי המהדורה. פורמט: פרק:פסוק<TAB>טקסט.')
+                write(f'{ld}/lxx-apocrypha/{b}_LXX.txt', hdr, lines)
+                manifest.append((L['n'], f'{heb} - יוונית', f'layer-{L["n"]}/lxx-apocrypha/{b}_LXX.txt', len(lines)))
     if L['n'] < N: pass
 # astronomy
 if os.path.exists(STAGE + '/astronomy'): shutil.rmtree(STAGE + '/astronomy')

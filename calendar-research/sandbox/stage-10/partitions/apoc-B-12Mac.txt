@@ -1,0 +1,2 @@
+corpus/layer-10/lxx-apocrypha/1Mac_LXX.txt
+corpus/layer-10/lxx-apocrypha/2Mac_LXX.txt
