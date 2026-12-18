@@ -141,3 +141,25 @@ done
 cd .. && python3 -I tools/build/export_lxx_sp.py "$PWD" && python3 tools/build/build_stage.py "$PWD" 9
 ```
 המגילות המקראיות של שלב 9 באות מאותו מאגר ETCBC/dss (מקור 2), דרך `_work/dss_txt/biblical/`.
+
+## תוספת לשלב 11: תרגומים ארמיים, פשיטתא, בן סירא העברי
+
+| # | מה זה | מי משתמש בו | מקור | גרסה (commit) בדיוק | גודל | רישיון |
+|---|---|---|---|---|---|---|
+| 7 | פשיטתא (סורית): מהדורת ליידן, ובשאר הספרים קודקס אמברוזיאנוס; כולל ספרים חיצוניים | `export_stage11.py` ← `_work/peshitta/`. נקרא רק `plain/0.2/` | https://github.com/ETCBC/peshitta | `9850f5addade26f681334aa475570bef9b0b440a` | 46MB | CC BY-NC 4.0 |
+| 8 | התרגומים הארמיים לתורה: אונקלוס, נאופיטי, "יונתן" לתורה, תרגומי הקטעים, קטעי הגניזה (על בסיס CAL) | `export_stage11.py` ← `_work/targum/`. נקרא רק `tf/0.1/` | https://github.com/ETCBC/targum | `b57577486b80c438a898ee8a3597c7708d761d7b` | 746MB | CC BY-NC 4.0 |
+| 9 | בן סירא העברי: טבלאות השוואה מילה-מילה בין כתבי היד (מצדה, גניזה A-F, 11QPsa) | `export_stage11.py` ← `_work/bensira_heb/` (הרכבה מחדש לפי כתב יד ופסוק) | https://github.com/metz-theolab/Variant_Analysis_of_Ben_Sira_Hebrew_Manuscripts | `a46e0ea84ca18ccfff2334fb1475785bddfa2a99` | 68MB | אין קובץ רישיון במאגר |
+
+הערות: Sefaria-Export (`b271cadec2cb978599a7742a7626eefc37a41cfa`) נבדק ואינו מכיל עוד טקסטים בגיט, ולכן לא שימש (הורד רק עץ הקבצים, בלי תוכן).
+בטבלאות בן סירא חסרים לעתים סימוני פרק; הסקריפט מסיק מעבר פרק כשמספר הפסוק יורד, ומדפיס את המקומות.
+```
+cd calendar-research/_downloads
+for spec in "peshitta https://github.com/ETCBC/peshitta.git 9850f5addade26f681334aa475570bef9b0b440a" \
+            "targum https://github.com/ETCBC/targum.git b57577486b80c438a898ee8a3597c7708d761d7b" \
+            "bensira-metz https://github.com/metz-theolab/Variant_Analysis_of_Ben_Sira_Hebrew_Manuscripts.git a46e0ea84ca18ccfff2334fb1475785bddfa2a99"; do
+  set -- $spec
+  git init -q "$1" && git -C "$1" remote add origin "$2"
+  git -C "$1" fetch -q --depth 1 origin "$3" && git -C "$1" checkout -q FETCH_HEAD
+done
+cd .. && python3 -I tools/build/export_stage11.py "$PWD" && python3 tools/build/build_stage.py "$PWD" 11
+```
