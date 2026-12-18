@@ -1,0 +1,5 @@
+corpus/layer-11/peshitta/Genesis.txt
+corpus/layer-11/peshitta/Exodus.txt
+corpus/layer-11/peshitta/Leviticus.txt
+corpus/layer-11/peshitta/Numbers.txt
+corpus/layer-11/peshitta/Deuteronomy.txt

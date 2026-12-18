@@ -1,0 +1,12 @@
+corpus/layer-11/bensira-hebrew/MS_11QPsa.txt
+corpus/layer-11/bensira-hebrew/MS_A.txt
+corpus/layer-11/bensira-hebrew/MS_A_mg.txt
+corpus/layer-11/bensira-hebrew/MS_B.txt
+corpus/layer-11/bensira-hebrew/MS_Bmg.txt
+corpus/layer-11/bensira-hebrew/MS_C.txt
+corpus/layer-11/bensira-hebrew/MS_D.txt
+corpus/layer-11/bensira-hebrew/MS_D_mg.txt
+corpus/layer-11/bensira-hebrew/MS_E.txt
+corpus/layer-11/bensira-hebrew/MS_F.txt
+corpus/layer-11/bensira-hebrew/MS_M.txt
+corpus/layer-11/peshitta/Sirach.txt

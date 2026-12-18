@@ -186,6 +186,35 @@ for L in LAYERS[:N]:
                        'מספור לפי המהדורה. פורמט: פרק:פסוק<TAB>טקסט.')
                 write(f'{ld}/lxx-apocrypha/{b}_LXX.txt', hdr, lines)
                 manifest.append((L['n'], f'{heb} - יוונית', f'layer-{L["n"]}/lxx-apocrypha/{b}_LXX.txt', len(lines)))
+        elif u[0] == 'targum':
+            TN = {'onqelos':'תרגום אונקלוס','neofiti_full':'תרגום נאופיטי','pseudo_jonathan':'תרגום "יונתן" לתורה (פסאודו-יונתן)'}
+            for fn in sorted(os.listdir(f'{ROOT}/_work/targum')):
+                tname, bk = fn[:-4].split('__')
+                heb = TN.get(tname) or ('תרגום הקטעים ' + tname.split('_')[-1].upper() if tname.startswith('fragment') else 'קטע תרגום מהגניזה ' + tname.split('fragment_')[-1].upper())
+                lines = open(f'{ROOT}/_work/targum/{fn}', encoding='utf8').read().rstrip('\n').split('\n')
+                hdr = (f'# {heb} - {bk}\n# שכבה {L["n"]}: {L["title"]}\n'
+                       '# תרגום ארמי לתורה. מקור: ETCBC Targum Corpus (Text-Fabric 0.1, CC BY-NC 4.0), על בסיס טקסטים של CAL. כתבי יד מימי הביניים (גניזת קהיר, כ"י נאופיטי 1, כ"י פסאודו-יונתן, מהדורות אונקלוס). '
+                       'זה תרגום עם הרחבות פרשניות: עד עקיף לנוסח העברי. שילובי מילים בלי רווח (למשל "מנשׁבאמתנשׁבא") הם נוסח הבסיס יחד עם קריאה חלופית שבכתב היד, כפי שהם בקובץ המקור. פורמט: פרק:פסוק<TAB>טקסט.')
+                write(f'{ld}/targum/{tname}__{bk}.txt', hdr, lines)
+                manifest.append((L['n'], f'{heb} - {bk}', f'layer-{L["n"]}/targum/{tname}__{bk}.txt', len(lines)))
+        elif u[0] == 'peshitta':
+            for fn in sorted(os.listdir(f'{ROOT}/_work/peshitta')):
+                lines = open(f'{ROOT}/_work/peshitta/{fn}', encoding='utf8').read().rstrip('\n').split('\n')
+                hdr = (f'# {fn[:-4]} - פשיטתא (סורית)\n# שכבה {L["n"]}: {L["title"]}\n'
+                       '# התרגום הסורי של המקרא ושל ספרים חיצוניים. מקור: ETCBC/peshitta (plain 0.2, CC BY-NC 4.0): הטקסט הראשי של מהדורת ליידן, ובספרים האחרים קודקס אמברוזיאנוס. '
+                       'זה תרגום: עד עקיף לנוסח שממנו תורגם. מספור לפי המקור. פורמט: פרק:פסוק<TAB>טקסט.')
+                write(f'{ld}/peshitta/{fn}', hdr, lines)
+                manifest.append((L['n'], f'פשיטתא {fn[:-4]}', f'layer-{L["n"]}/peshitta/{fn}', len(lines)))
+        elif u[0] == 'bensira_heb':
+            for fn in sorted(os.listdir(f'{ROOT}/_work/bensira_heb')):
+                lines = open(f'{ROOT}/_work/bensira_heb/{fn}', encoding='utf8').read().rstrip('\n').split('\n')
+                ms = fn[3:-4]
+                hdr = (f'# בן סירא העברי - כתב יד {ms}\n# שכבה {L["n"]}: {L["title"]}\n'
+                       '# מקור: טבלאות ההשוואה מילה-מילה של metz-theolab/Variant_Analysis_of_Ben_Sira_Hebrew_Manuscripts (בלי קובץ רישיון), שהורכבו כאן מחדש לפי כתב יד ופסוק. '
+                       'כתבי היד: M = מגילת מצדה; A-F = גניזת קהיר (ימי הביניים); 11QPsa = 11Q5; "mg" = הערת שוליים בכתב היד. '
+                       'זו הרכבה מכנית: ייתכנו כפילויות או חוסרים בגבולות הקטעים, ותווית הפסוק כפי שבקובץ המקור (גם צורות כמו "25b/43:1a"). סימנים על אותיות (למשל ֟, ̊) הם סימני וודאות של המהדירים. פורמט: פרק:פסוק<TAB>טקסט.')
+                write(f'{ld}/bensira-hebrew/{fn}', hdr, lines)
+                manifest.append((L['n'], f'בן סירא העברי כ"י {ms}', f'layer-{L["n"]}/bensira-hebrew/{fn}', len(lines)))
     if L['n'] < N: pass
 # astronomy
 if os.path.exists(STAGE + '/astronomy'): shutil.rmtree(STAGE + '/astronomy')
