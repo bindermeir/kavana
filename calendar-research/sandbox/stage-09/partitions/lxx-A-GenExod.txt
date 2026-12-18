@@ -1,0 +1,2 @@
+corpus/layer-9/lxx/Gen_LXX.txt
+corpus/layer-9/lxx/Exod_LXX.txt

@@ -1,0 +1,3 @@
+corpus/layer-9/lxx/Lev_LXX.txt
+corpus/layer-9/lxx/Num_LXX.txt
+corpus/layer-9/lxx/Deut_LXX.txt

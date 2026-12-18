@@ -1,0 +1,8 @@
+corpus/layer-9/lxx/Ps_LXX.txt
+corpus/layer-9/lxx/Job_LXX.txt
+corpus/layer-9/lxx/Prov_LXX.txt
+corpus/layer-9/lxx/Qoh_LXX.txt
+corpus/layer-9/lxx/Cant_LXX.txt
+corpus/layer-9/lxx/Esth_LXX.txt
+corpus/layer-9/lxx/DanOG_LXX.txt
+corpus/layer-9/lxx/DanTh_LXX.txt

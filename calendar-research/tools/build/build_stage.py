@@ -66,7 +66,7 @@ def source_of(b, c, v):
             if ha: res['a'] = s
             if hb: res['b'] = s
     return res
-STAGE = f'{ROOT}/sandbox/stage-{N:02d}'
+STAGE = os.environ.get('STAGE_DIR') or f'{ROOT}/sandbox/stage-{N:02d}'
 if os.path.exists(STAGE + '/corpus'): shutil.rmtree(STAGE + '/corpus')
 os.makedirs(STAGE + '/corpus', exist_ok=True); os.makedirs(STAGE + '/output', exist_ok=True)
 cache = {}
@@ -148,6 +148,31 @@ for L in LAYERS[:N]:
                        '# מגילה מקראית מקומראן, תעתיק Abegg. סימון: [ ] = אותיות שהושלמו ע"י עורך מודרני (לא נראות בכתב היד; בכתבי יד מקראיים העורכים משלימים לרוב לפי נוסח המסורה, ולכן השלמה אינה ראיה לנוסח); {N} = סימני מספר; ◦ = אות חסרה/לא קריאה; # = אות לא ודאית. פורמט: עמודה/קטע:שורה [ספר פרק:פסוק לפי ההתאמה של העורך]<TAB>טקסט. ההשוואה לנוסח המסורה: קבצי השכבות 1-8 באותו קורפוס.')
                 write(f'{ld}/biblical-scrolls/{q}.txt', hdr, [txt[1].rstrip('\n')])
                 manifest.append((L['n'], f'מגילה מקראית {q}', f'layer-{L["n"]}/biblical-scrolls/{q}.txt', txt[1].count('\n')))
+        elif u[0] == 'sp':
+            SPN = {'Genesis':'Gen','Exodus':'Exod','Leviticus':'Lev','Numbers':'Num','Deuteronomy':'Deut'}
+            for full, b in SPN.items():
+                lines = open(f'{ROOT}/_work/sp/{full}.txt', encoding='utf8').read().rstrip('\n').split('\n')
+                hdr = (f'# {HEB[b]} - נוסח השומרונים (התורה השומרונית)\n# שכבה {L["n"]}: {L["title"]}\n'
+                       '# עד נוסח עברי. כתבי יד מימי הביניים: MS Dublin Chester Beatty Library 751 (בראשית א - דברים לב:לו) ו-MS Garizim 1 (דברים לב:לו ב - לד), במהדורת Schorch (פרויקט CACCHT, Text-Fabric 7.5.1, CC BY-NC 4.0). טקסט עיצורי. '
+                       'פורמט: פרק:פסוק<TAB>טקסט; אם קיים: «מהדורת טל-פלורנטין: מילה כאן→מילה שם (סוג ההבדל)» = קריאה שונה במהדורה אחרת של הנוסח השומרוני. מספור הפסוקים לפי המהדורה; תוספות שאין במסורה מקובצות תחת מספר הפסוק הסמוך. ההשוואה לנוסח המסורה: קבצי התורה בשכבות 1-4.')
+                write(f'{ld}/samaritan/{b}_SP.txt', hdr, lines)
+                manifest.append((L['n'], f'{HEB[b]} - נוסח השומרונים', f'layer-{L["n"]}/samaritan/{b}_SP.txt', len(lines)))
+        elif u[0] == 'lxx':
+            LX = [('Gen','בראשית'),('Exod','שמות'),('Lev','ויקרא'),('Num','במדבר'),('Deut','דברים'),('JoshB','יהושע (נוסח B)'),('JoshA','יהושע (נוסח A)'),
+                  ('JudgB','שופטים (נוסח B)'),('JudgA','שופטים (נוסח A)'),('Ruth','רות'),('1Sam','שמואל א (ממלכות א)'),('2Sam','שמואל ב (ממלכות ב)'),
+                  ('1Kgs','מלכים א (ממלכות ג)'),('2Kgs','מלכים ב (ממלכות ד)'),('1Chr','דברי הימים א'),('2Chr','דברי הימים ב'),('Ezra','עזרא (עזרא ב׳ א-י)'),
+                  ('Neh','נחמיה (עזרא ב׳ יא-כג)'),('Esth','אסתר (עם התוספות היווניות)'),('Job','איוב'),('Ps','תהלים'),('Prov','משלי'),('Qoh','קהלת'),
+                  ('Cant','שיר השירים'),('Isa','ישעיהו'),('Jer','ירמיהו'),('Lam','איכה'),('Ezek','יחזקאל'),('DanOG','דניאל (התרגום הישן)'),
+                  ('DanTh','דניאל (נוסח תאודוטיון)'),('Hos','הושע'),('Joel','יואל'),('Amos','עמוס'),('Obad','עובדיה'),('Jonah','יונה'),('Mic','מיכה'),
+                  ('Nah','נחום'),('Hab','חבקוק'),('Zeph','צפניה'),('Hag','חגי'),('Zech','זכריה'),('Mal','מלאכי')]
+            for b, heb in LX:
+                lines = open(f'{ROOT}/_work/lxx/{b}.txt', encoding='utf8').read().rstrip('\n').split('\n')
+                hdr = (f'# {heb} - תרגום השבעים (יוונית)\n# שכבה {L["n"]}: {L["title"]}\n'
+                       '# תרגום יווני של המקרא. כאן: המהדורה הביקורתית של Rahlfs (1935), קובץ eliranwong/LXX-Rahlfs-1935 (CC BY-NC-SA 4.0); תגי הדקדוק הוסרו. '
+                       'זהו תרגום: הוא עד עקיף לנוסח העברי שממנו תורגם, ואינו שווה לו. המהדורה היא שחזור מודרני מכתבי יד יווניים מאוחרים יותר. '
+                       'מספור הפרקים והפסוקים לפי המהדורה, ועלול להיות שונה מהמסורה (במיוחד בתהלים, בירמיהו, בשמות לה-מ ובאסתר). ספרים שאינם במקרא העברי (ספרים חיצוניים) לא נכללו. פורמט: פרק:פסוק<TAB>טקסט.')
+                write(f'{ld}/lxx/{b}_LXX.txt', hdr, lines)
+                manifest.append((L['n'], f'{heb} - תרגום השבעים', f'layer-{L["n"]}/lxx/{b}_LXX.txt', len(lines)))
     if L['n'] < N: pass
 # astronomy
 if os.path.exists(STAGE + '/astronomy'): shutil.rmtree(STAGE + '/astronomy')

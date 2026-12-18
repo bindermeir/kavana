@@ -1,0 +1,16 @@
+corpus/layer-9/lxx/Isa_LXX.txt
+corpus/layer-9/lxx/Jer_LXX.txt
+corpus/layer-9/lxx/Lam_LXX.txt
+corpus/layer-9/lxx/Ezek_LXX.txt
+corpus/layer-9/lxx/Hos_LXX.txt
+corpus/layer-9/lxx/Joel_LXX.txt
+corpus/layer-9/lxx/Amos_LXX.txt
+corpus/layer-9/lxx/Obad_LXX.txt
+corpus/layer-9/lxx/Jonah_LXX.txt
+corpus/layer-9/lxx/Mic_LXX.txt
+corpus/layer-9/lxx/Nah_LXX.txt
+corpus/layer-9/lxx/Hab_LXX.txt
+corpus/layer-9/lxx/Zeph_LXX.txt
+corpus/layer-9/lxx/Hag_LXX.txt
+corpus/layer-9/lxx/Zech_LXX.txt
+corpus/layer-9/lxx/Mal_LXX.txt

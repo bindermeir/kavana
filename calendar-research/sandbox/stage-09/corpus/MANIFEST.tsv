@@ -1058,3 +1058,50 @@
 9	מגילה מקראית Xq1	layer-9/biblical-scrolls/Xq1.txt	26
 9	מגילה מקראית Xq2	layer-9/biblical-scrolls/Xq2.txt	26
 9	מגילה מקראית Xq3	layer-9/biblical-scrolls/Xq3.txt	37
+9	בראשית - נוסח השומרונים	layer-9/samaritan/Gen_SP.txt	1533
+9	שמות - נוסח השומרונים	layer-9/samaritan/Exod_SP.txt	1203
+9	ויקרא - נוסח השומרונים	layer-9/samaritan/Lev_SP.txt	859
+9	במדבר - נוסח השומרונים	layer-9/samaritan/Num_SP.txt	1289
+9	דברים - נוסח השומרונים	layer-9/samaritan/Deut_SP.txt	957
+9	בראשית - תרגום השבעים	layer-9/lxx/Gen_LXX.txt	1531
+9	שמות - תרגום השבעים	layer-9/lxx/Exod_LXX.txt	1163
+9	ויקרא - תרגום השבעים	layer-9/lxx/Lev_LXX.txt	859
+9	במדבר - תרגום השבעים	layer-9/lxx/Num_LXX.txt	1287
+9	דברים - תרגום השבעים	layer-9/lxx/Deut_LXX.txt	959
+9	יהושע (נוסח B) - תרגום השבעים	layer-9/lxx/JoshB_LXX.txt	643
+9	יהושע (נוסח A) - תרגום השבעים	layer-9/lxx/JoshA_LXX.txt	95
+9	שופטים (נוסח B) - תרגום השבעים	layer-9/lxx/JudgB_LXX.txt	617
+9	שופטים (נוסח A) - תרגום השבעים	layer-9/lxx/JudgA_LXX.txt	618
+9	רות - תרגום השבעים	layer-9/lxx/Ruth_LXX.txt	85
+9	שמואל א (ממלכות א) - תרגום השבעים	layer-9/lxx/1Sam_LXX.txt	772
+9	שמואל ב (ממלכות ב) - תרגום השבעים	layer-9/lxx/2Sam_LXX.txt	695
+9	מלכים א (ממלכות ג) - תרגום השבעים	layer-9/lxx/1Kgs_LXX.txt	756
+9	מלכים ב (ממלכות ד) - תרגום השבעים	layer-9/lxx/2Kgs_LXX.txt	719
+9	דברי הימים א - תרגום השבעים	layer-9/lxx/1Chr_LXX.txt	930
+9	דברי הימים ב - תרגום השבעים	layer-9/lxx/2Chr_LXX.txt	821
+9	עזרא (עזרא ב׳ א-י) - תרגום השבעים	layer-9/lxx/Ezra_LXX.txt	280
+9	נחמיה (עזרא ב׳ יא-כג) - תרגום השבעים	layer-9/lxx/Neh_LXX.txt	392
+9	אסתר (עם התוספות היווניות) - תרגום השבעים	layer-9/lxx/Esth_LXX.txt	164
+9	איוב - תרגום השבעים	layer-9/lxx/Job_LXX.txt	1069
+9	תהלים - תרגום השבעים	layer-9/lxx/Ps_LXX.txt	2533
+9	משלי - תרגום השבעים	layer-9/lxx/Prov_LXX.txt	891
+9	קהלת - תרגום השבעים	layer-9/lxx/Qoh_LXX.txt	222
+9	שיר השירים - תרגום השבעים	layer-9/lxx/Cant_LXX.txt	117
+9	ישעיהו - תרגום השבעים	layer-9/lxx/Isa_LXX.txt	1289
+9	ירמיהו - תרגום השבעים	layer-9/lxx/Jer_LXX.txt	1298
+9	איכה - תרגום השבעים	layer-9/lxx/Lam_LXX.txt	151
+9	יחזקאל - תרגום השבעים	layer-9/lxx/Ezek_LXX.txt	1267
+9	דניאל (התרגום הישן) - תרגום השבעים	layer-9/lxx/DanOG_LXX.txt	406
+9	דניאל (נוסח תאודוטיון) - תרגום השבעים	layer-9/lxx/DanTh_LXX.txt	424
+9	הושע - תרגום השבעים	layer-9/lxx/Hos_LXX.txt	197
+9	יואל - תרגום השבעים	layer-9/lxx/Joel_LXX.txt	73
+9	עמוס - תרגום השבעים	layer-9/lxx/Amos_LXX.txt	146
+9	עובדיה - תרגום השבעים	layer-9/lxx/Obad_LXX.txt	21
+9	יונה - תרגום השבעים	layer-9/lxx/Jonah_LXX.txt	48
+9	מיכה - תרגום השבעים	layer-9/lxx/Mic_LXX.txt	105
+9	נחום - תרגום השבעים	layer-9/lxx/Nah_LXX.txt	47
+9	חבקוק - תרגום השבעים	layer-9/lxx/Hab_LXX.txt	56
+9	צפניה - תרגום השבעים	layer-9/lxx/Zeph_LXX.txt	53
+9	חגי - תרגום השבעים	layer-9/lxx/Hag_LXX.txt	38
+9	זכריה - תרגום השבעים	layer-9/lxx/Zech_LXX.txt	211
+9	מלאכי - תרגום השבעים	layer-9/lxx/Mal_LXX.txt	55

@@ -1,0 +1,7 @@
+corpus/layer-9/lxx/JoshB_LXX.txt
+corpus/layer-9/lxx/JoshA_LXX.txt
+corpus/layer-9/lxx/JudgB_LXX.txt
+corpus/layer-9/lxx/JudgA_LXX.txt
+corpus/layer-9/lxx/Ruth_LXX.txt
+corpus/layer-9/lxx/1Sam_LXX.txt
+corpus/layer-9/lxx/2Sam_LXX.txt

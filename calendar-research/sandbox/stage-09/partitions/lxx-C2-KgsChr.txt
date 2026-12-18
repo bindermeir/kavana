@@ -1,0 +1,6 @@
+corpus/layer-9/lxx/1Kgs_LXX.txt
+corpus/layer-9/lxx/2Kgs_LXX.txt
+corpus/layer-9/lxx/1Chr_LXX.txt
+corpus/layer-9/lxx/2Chr_LXX.txt
+corpus/layer-9/lxx/Ezra_LXX.txt
+corpus/layer-9/lxx/Neh_LXX.txt

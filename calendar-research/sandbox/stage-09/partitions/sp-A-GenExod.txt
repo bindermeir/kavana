@@ -1,0 +1,2 @@
+corpus/layer-9/samaritan/Gen_SP.txt
+corpus/layer-9/samaritan/Exod_SP.txt

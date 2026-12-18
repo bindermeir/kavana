@@ -1,0 +1,3 @@
+corpus/layer-9/samaritan/Lev_SP.txt
+corpus/layer-9/samaritan/Num_SP.txt
+corpus/layer-9/samaritan/Deut_SP.txt
