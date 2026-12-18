@@ -141,6 +141,13 @@ for L in LAYERS[:N]:
                        '# תעתיק Abegg. סימון: [ ] = אותיות שהושלמו ע"י עורך מודרני (לא נראות בכתב היד); {N} = סימני מספר קדומים, בערכם המספרי; ◦ = אות חסרה/לא קריאה; # = אות לא ודאית. פורמט: עמודה/קטע:שורה<TAB>טקסט' + note)
                 write(f'{ld}/qumran/{q}.txt', hdr, [txt[1].rstrip('\n')])
                 manifest.append((L['n'], f'קומראן {q}', f'layer-{L["n"]}/qumran/{q}.txt', txt[1].count('\n')))
+        elif u[0] == 'qumran_bib':
+            for q in sorted(x[:-4] for x in os.listdir(f'{DSS}/biblical')):
+                txt = open(f'{DSS}/biblical/{q}.txt', encoding='utf8').read().split('\n', 1)
+                hdr = (f'{txt[0]}\n# שכבה {L["n"]}: {L["title"]} ({L["dating"]})\n'
+                       '# מגילה מקראית מקומראן, תעתיק Abegg. סימון: [ ] = אותיות שהושלמו ע"י עורך מודרני (לא נראות בכתב היד; בכתבי יד מקראיים העורכים משלימים לרוב לפי נוסח המסורה, ולכן השלמה אינה ראיה לנוסח); {N} = סימני מספר; ◦ = אות חסרה/לא קריאה; # = אות לא ודאית. פורמט: עמודה/קטע:שורה [ספר פרק:פסוק לפי ההתאמה של העורך]<TAB>טקסט. ההשוואה לנוסח המסורה: קבצי השכבות 1-8 באותו קורפוס.')
+                write(f'{ld}/biblical-scrolls/{q}.txt', hdr, [txt[1].rstrip('\n')])
+                manifest.append((L['n'], f'מגילה מקראית {q}', f'layer-{L["n"]}/biblical-scrolls/{q}.txt', txt[1].count('\n')))
     if L['n'] < N: pass
 # astronomy
 if os.path.exists(STAGE + '/astronomy'): shutil.rmtree(STAGE + '/astronomy')
