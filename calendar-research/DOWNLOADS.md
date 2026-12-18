@@ -119,3 +119,25 @@ python -I tools/build/build_stage.py "$PWD" 1      # וכך לכל שלב 1..8
 
 ## 5. דברים נוספים מחוץ ל-git
 - `.claude/settings.local.json`: הגדרות של הסשן בענן שחוסמות גישה לרשת לסוכני המחקר. מקומי בלבד, ולא נדרש לשחזור.
+
+## תוספת לשלב 9: נוסח השומרונים ותרגום השבעים
+
+| # | מה זה | מי משתמש בו | מקור | גרסה (commit) בדיוק | גודל | רישיון |
+|---|---|---|---|---|---|---|
+| 4 | נוסח השומרונים לתורה, Text-Fabric (CACCHT; כתבי היד Chester Beatty 751 ו-Garizim 1, מהדורת Schorch; כולל קריאות מהדורת טל-פלורנטין) | `export_lxx_sp.py` ← `_work/sp/` ← `build_stage.py` (שלב 9). נקרא רק `tf/7.5.1/` | https://github.com/DT-UCPH/sp | `eec6ab2249bea5a7e96a2e51c42de64fd0579f2a` | 1009MB (מלא) | CC BY-NC 4.0 |
+| 5 | תרגום השבעים, מהדורת Rahlfs (1935), עם תגי דקדוק | `export_lxx_sp.py` ← `_work/lxx/` ← `build_stage.py` (שלב 9). נקרא רק `11_end-users_files/MyBible/Bibles/` | https://github.com/eliranwong/LXX-Rahlfs-1935 | `21f5a75ca4369dc88f355f07716db901c05755f4` | 825MB (מלא) | CC BY-NC-SA 4.0 |
+| 6 | תרגום השבעים, מהדורת Swete (חלקי, 18 ספרים) | לא בשימוש כרגע (הורד לבדיקה) | https://github.com/sleeptillseven/LXX-Swete | `b54817435e4de153d045fd418385843b1bc716fa` | 30MB | CC BY-NC-SA 4.0 |
+
+הורדה (אותה שיטה כמו "שחזור מדויק" למעלה):
+```
+cd calendar-research/_downloads
+for spec in "LXX-Rahlfs-1935 https://github.com/eliranwong/LXX-Rahlfs-1935.git 21f5a75ca4369dc88f355f07716db901c05755f4" \
+            "LXX-Swete https://github.com/sleeptillseven/LXX-Swete.git b54817435e4de153d045fd418385843b1bc716fa" \
+            "sp https://github.com/DT-UCPH/sp.git eec6ab2249bea5a7e96a2e51c42de64fd0579f2a"; do
+  set -- $spec
+  git init -q "$1" && git -C "$1" remote add origin "$2"
+  git -C "$1" fetch -q --depth 1 origin "$3" && git -C "$1" checkout -q FETCH_HEAD
+done
+cd .. && python3 -I tools/build/export_lxx_sp.py "$PWD" && python3 tools/build/build_stage.py "$PWD" 9
+```
+המגילות המקראיות של שלב 9 באות מאותו מאגר ETCBC/dss (מקור 2), דרך `_work/dss_txt/biblical/`.
