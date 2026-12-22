@@ -1,7 +1,7 @@
 """Test the 24-course rota (order of 1 Chr 24:7-18) and the 29/30 series on the 364-day frame against every visible entry of 4Q320 f1 and 4Q321.
 Frame: 30/30/31 per quarter, 1/1 = w4, year 1 opens in the week of Gamul. An entry counts only by its visible (unbracketed) parts."""
 import re, sys
-ROOT = sys.argv[1]; Q = f'{ROOT}/sandbox/stage-11/corpus/layer-8/qumran/'
+ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'; Q = f'{ROOT}/sandbox/stage-11/corpus/layer-8/qumran/'
 C = ['יהויריב','ידעיה','חרים','שערים','מלכיה','מימין','הקוץ','אביה','ישוע','שכניה','אלישיב','יקים','חפה','ישבאב','בלגה','אמר','חזיר','הפצץ','פתחיה','יחזקאל','יכין','גמול','דליהו','מעזיהו']
 L = [30, 30, 31] * 4
 def doy(m, d): return sum(L[:m - 1]) + d - 1
