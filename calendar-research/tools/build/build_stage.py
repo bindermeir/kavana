@@ -220,7 +220,7 @@ for L in LAYERS[:N]:
             for fn in sorted(os.listdir(f'{ROOT}/_work/bensira_tei')):
                 ms = fn[3:-4]; lines = open(f'{ROOT}/_work/bensira_tei/{fn}', encoding='utf8').read().rstrip('\n').split('\n')
                 hdr = (f'# בן סירא העברי - כתב יד {NM[ms]}\n# שכבה {L["n"]}: {L["title"]}\n'
-                       '# תעתיק: F. M. Rey, E. D. Reymond, A Critical Edition of the Hebrew Manuscripts of Ben Sira (2024), קובצי metz-theolab/bensira-xml (CC BY-SA 4.0). מחליף את ההרכבה המכנית שבשכבה 11 (layer-11/bensira-hebrew); בסתירה ביניהם - הקובץ הזה קובע.\n'
+                       '# תעתיק: F. M. Rey, E. D. Reymond, A Critical Edition of the Hebrew Manuscripts of Ben Sira (2024), קובצי metz-theolab/bensira-xml (CC BY-SA 4.0).\n'
                        '# סימון: [ ] = אותיות שהשלימו המהדירים, אינן נראות (אינן ראיה); [… ] = חסר בכתב היד; ◦ = אות לא קריאה; נקודה או עיגול מעל אות = קריאה לא ודאית; / = סוף צלע; "שוליים" = הערה שכתובה בשולי כתב היד או מעל השורה. '
                        'פורמט: פרק:פסוק<TAB>טקסט<TAB>(דף ושורה). הסדר כסדר השורות בכתב היד; מספור הפסוקים לפי המהדורה ועשוי להיות שונה מהיוונית. פסוק שאינו מופיע = לא שרד בכתב היד הזה.')
                 write(f'{ld}/bensira-hebrew/{fn}', hdr, lines); manifest.append((L['n'], f'בן סירא העברי כ"י {NM[ms]}', f'layer-{L["n"]}/bensira-hebrew/{fn}', len(lines)))
