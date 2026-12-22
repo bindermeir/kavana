@@ -163,3 +163,21 @@ for spec in "peshitta https://github.com/ETCBC/peshitta.git 9850f5addade26f68133
 done
 cd .. && python3 -I tools/build/export_stage11.py "$PWD" && python3 tools/build/build_stage.py "$PWD" 11
 ```
+
+## תוספת לשלב 12: בן סירא במהדורה ביקורתית, תרגומים לנביאים ולכתובים
+
+| # | מה זה | מי משתמש בו | מקור | גרסה | גודל | רישיון |
+|---|---|---|---|---|---|---|
+| 10 | בן סירא העברי, תעתיק TEI של כל כתבי היד (Rey ו-Reymond, Brill 2024) | `export_stage12.py` ← `_work/bensira_tei/`. נקרא רק `tei_files/` | https://github.com/metz-theolab/bensira-xml | commit `ea95ad1fcb49c5561254a79ca0420292489eb4aa` | כ-1MB | CC BY-SA 4.0 |
+| 11 | תרגום יונתן לנביאים, תרגומים לכתובים, תרגום שני לאסתר | `fetch_stage12.py`, `export_stage12.py` ← `_work/targum_np/` | הדלי הציבורי של Sefaria (`storage.googleapis.com/sefaria-export`), לפי `books.json` שב-https://github.com/Sefaria/Sefaria-Export | הורד 2026-12-22; טביעות אצבע (sha256) נכתבות ל-`_downloads/sefaria/targum/INDEX.tsv` | כ-5MB | Public Domain לפי הקבצים; תרגום שני לאסתר: "unknown" |
+
+התוצרים המעובדים (`_work/`) נמצאים ב-git, כך שאין צורך להוריד כדי לקרוא או לבנות את ארגז החול.
+```
+cd calendar-research && mkdir -p _downloads/sefaria
+git clone --depth 1 https://github.com/metz-theolab/bensira-xml.git _downloads/bensira-xml
+curl -o _downloads/sefaria/books.json https://raw.githubusercontent.com/Sefaria/Sefaria-Export/master/books.json
+python3 -I tools/build/fetch_stage12.py "$PWD/_downloads"
+python3 -I tools/build/export_stage12.py "$PWD"
+python3 -I tools/build/fullmoon_day.py _work/astronomy
+python3 tools/build/build_stage.py "$PWD" 12
+```

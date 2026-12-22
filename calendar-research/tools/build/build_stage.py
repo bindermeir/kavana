@@ -215,6 +215,24 @@ for L in LAYERS[:N]:
                        'זו הרכבה מכנית: ייתכנו כפילויות או חוסרים בגבולות הקטעים, ותווית הפסוק כפי שבקובץ המקור (גם צורות כמו "25b/43:1a"). סימנים על אותיות (למשל ֟, ̊) הם סימני וודאות של המהדירים. פורמט: פרק:פסוק<TAB>טקסט.')
                 write(f'{ld}/bensira-hebrew/{fn}', hdr, lines)
                 manifest.append((L['n'], f'בן סירא העברי כ"י {ms}', f'layer-{L["n"]}/bensira-hebrew/{fn}', len(lines)))
+        elif u[0] == 'bensira_tei':
+            NM = {'a':'A (גניזת קהיר)','b':'B (גניזת קהיר)','c':'C (גניזת קהיר)','d':'D (גניזת קהיר)','e':'E (גניזת קהיר)','f':'F (גניזת קהיר)','masada':'M (מגילת מצדה)','11QPsa':'11QPsa (קומראן)','2Q18':'2Q18 (קומראן)'}
+            for fn in sorted(os.listdir(f'{ROOT}/_work/bensira_tei')):
+                ms = fn[3:-4]; lines = open(f'{ROOT}/_work/bensira_tei/{fn}', encoding='utf8').read().rstrip('\n').split('\n')
+                hdr = (f'# בן סירא העברי - כתב יד {NM[ms]}\n# שכבה {L["n"]}: {L["title"]}\n'
+                       '# תעתיק: F. M. Rey, E. D. Reymond, A Critical Edition of the Hebrew Manuscripts of Ben Sira (2024), קובצי metz-theolab/bensira-xml (CC BY-SA 4.0). מחליף את ההרכבה המכנית שבשכבה 11 (layer-11/bensira-hebrew); בסתירה ביניהם - הקובץ הזה קובע.\n'
+                       '# סימון: [ ] = אותיות שהשלימו המהדירים, אינן נראות (אינן ראיה); [… ] = חסר בכתב היד; ◦ = אות לא קריאה; נקודה או עיגול מעל אות = קריאה לא ודאית; / = סוף צלע; "שוליים" = הערה שכתובה בשולי כתב היד או מעל השורה. '
+                       'פורמט: פרק:פסוק<TAB>טקסט<TAB>(דף ושורה). הסדר כסדר השורות בכתב היד; מספור הפסוקים לפי המהדורה ועשוי להיות שונה מהיוונית. פסוק שאינו מופיע = לא שרד בכתב היד הזה.')
+                write(f'{ld}/bensira-hebrew/{fn}', hdr, lines); manifest.append((L['n'], f'בן סירא העברי כ"י {NM[ms]}', f'layer-{L["n"]}/bensira-hebrew/{fn}', len(lines)))
+        elif u[0] == 'targum_np':
+            for fn in sorted(os.listdir(f'{ROOT}/_work/targum_np')):
+                j = json.load(open(f'{ROOT}/_work/targum_np/{fn}', encoding='utf8'))
+                f2 = re.sub(r'[^A-Za-z0-9]+', '_', j['title']) + ('_YemenMSS' if 'Yemen' in j['version'] else '') + '.txt'
+                hdr = (f'# {j["title"]} - תרגום ארמי\n# שכבה {L["n"]}: {L["title"]}\n# מהדורה: {j["version"]}, דרך Sefaria. כתב היד שמאחורי הנוסח ותאריכו אינם מצוינים בקובץ.\n'
+                       '# זהו תרגום, לפעמים עם הרחבות פרשניות: עד עקיף לנוסח העברי. טקסט בסוגריים שמתחיל ב-ס"א או נ"א = קריאה אחרת שהמדפיס רשם. פורמט: פרק:פסוק<TAB>טקסט.')
+                write(f'{ld}/targum/{f2}', hdr + ' טקסט עיצורי.', [f'{r}\t{consonantal(t)}' for r, t in j['verses']])
+                write(f'{ld}/targum/pointed/{f2}', hdr + ' עם ניקוד המהדורה - לעיון משני.', [f'{r}\t{t}' for r, t in j['verses']])
+                manifest.append((L['n'], j['title'], f'layer-{L["n"]}/targum/{f2}', len(j['verses'])))
     if L['n'] < N: pass
 # astronomy
 if os.path.exists(STAGE + '/astronomy'): shutil.rmtree(STAGE + '/astronomy')
