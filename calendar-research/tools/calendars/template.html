@@ -66,6 +66,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:right;
 <div class="scroll"><table class="mx" id="mx"></table></div>
 </div></section>
 @@Q503@@
+@@REEXAM@@
 <section class="band"><div class="in">
 <h2>איך היו נראים תאריכי התורה בכל אחת מהשיטות</h2>
 <p>התורה נותנת תאריכים בלי אורך חודש. זו השוואה בין שתי דרכים להשלים אותם. אף טקסט במקרא אינו בוחר ביניהן.</p>
@@ -81,7 +82,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:right;
 </div>
 <h3>כמה הלוח של 364 זז מול העונות</h3>
 <div class="ctl"><label for="yr">אחרי</label><select id="yr"></select><strong id="drift"></strong></div>
-<p class="note">בלי הוספת ימים. אף טקסט בקורפוס אינו כותב תיקון.</p>
+<p class="note">בלי הוספת ימים. אף טקסט בקורפוס אינו כותב תיקון. מנגד, מספרי החודשים צמודים לעונות בכל התקופות (יהושע, ירמיהו, עזרא, יובלים), וחנוך פ מתאר שנים שבהן הפירות מאחרים.</p>
 </div></section>
 <section class="band wine"><div class="in">
 <h2>איך לקרוא את הלוחות</h2>
@@ -104,7 +105,7 @@ const dt=f=>f.m===0?`<span class="dt n">כל חודש</span>`:f.m&&f.d?`<span cl
 const feast=(s,m,d)=>s.fe.filter(f=>f.m&&f.d&&f.n&&doy(m,d)>=doy(f.m,f.d)&&doy(m,d)<doy(f.m,f.d)+f.n);
 const NM={d:{2:'זו',7:'האתנים',8:'בול'},pe:{1:'ניסן',3:'סיון',9:'כסלו',10:'טבת',11:'שבט',12:'אדר'},ma:{9:'כסלו',11:'שבט',12:'אדר'}};
 function grid(s){return `<div class="ctl"><label for="y">שנה במחזור</label><select id="y">${[1,2,3,4,5,6].map(i=>`<option${i==yr?' selected':''}>${i}</option>`).join('')}</select><label><input type="checkbox" id="ser"${ser?' checked':''}>סדרת 29/30 שבמגילה 4Q320</label></div>
-<div class="year">${L.map((n,i)=>{const m=i+1,o=inf(yr,m,1).w;return `<div class="mo"><b>חודש ${m}<span>${n} ימים</span></b><div class="g">${['א','ב','ג','ד','ה','ו','ש'].map(x=>`<i>${x}</i>`).join('')}${'<i></i>'.repeat(o)}${Array.from({length:n},(_,k)=>{const d=k+1,f=feast(s,m,d),st=f.some(z=>z.d===d&&z.m===m),w=inf(yr,m,d).w,x=ser&&X.some(z=>z[0]==(yr-1)%3+1&&z[1]==m&&z[2]==d);return `<button data-m="${m}" data-d="${d}" class="${st?'f':f.length?'f2':w==6?'s':''}${x?' x':''}" aria-pressed="${sel[0]==m&&sel[1]==d}" aria-label="${d} בחודש ${m}${f.length?', '+f.map(z=>z.name).join(', '):''}">${d}</button>`}).join('')}</div></div>`}).join('')}</div><p class="day" id="day"></p>`}
+<div class="year">${L.map((n,i)=>{const m=i+1,o=inf(yr,m,1).w;return `<div class="mo"><b>חודש ${m}<span>${n} ימים</span></b><div class="g">${['א','ב','ג','ד','ה','ו','ש'].map(x=>`<i>${x}</i>`).join('')}${'<i></i>'.repeat(o)}${Array.from({length:n},(_,k)=>{const d=k+1,f=feast(s,m,d),st=f.some(z=>z.d===d&&z.m===m),w=inf(yr,m,d).w,x=ser&&X.some(z=>z[0]==(yr-1)%3+1&&z[1]==m&&z[2]==d);return `<button data-m="${m}" data-d="${d}" class="${st?'f':f.length?'f2':w==6?'s':''}${x?' x':''}" aria-pressed="${sel[0]==m&&sel[1]==d}" aria-label="${d} בחודש ${m}${f.length?', '+f.map(z=>z.name).join(', '):''}">${d}</button>`}).join('')}</div></div>`}).join('')}</div>${ser?'<p class="note">הסימון: אירוע בלי שם שהמגילה רושמת כל 29 או 30 יום, 37 פעמים בשלוש שנים. לפי המגילות הארמיות של חנוך זה כנראה סוף חודש הירח ולא המילוא. לא הוכרע.</p>':''}<p class="day" id="day"></p>`}
 function day(s){const[m,d]=sel,i=inf(yr,m,d),f=feast(s,m,d);$('day').innerHTML=`<strong>${d} בחודש ${m}, ${i.w==6?'שבת':'יום '+W[i.w]}</strong>${f.length?'. '+f.map(z=>z.name).join(', '):''}. משמרת ${i.c}${i.w==6?`, ונכנסת ${i.e}`:''}.`}
 function ruler(s){const u=NM[s.id]||{};return `<div class="rul">${L.map((_,i)=>{const m=i+1,a=s.fe.filter(f=>f.m===m),b=a.filter(f=>f.d);return `<div class="r"><b>חודש ${m}${u[m]?`<small>${u[m]}</small>`:''}</b><div><div class="tr">${b.map(f=>{const k=f.n||1,adj=k==1&&b.some(z=>z.d==f.d+1);return `<u style="${adj?`left:${(31-f.d)/31*100}%`:`right:${(f.d-1)/31*100}%`};width:${Math.min(k,31-f.d)/31*100}%">${f.d}</u>`}).join('')}<em title="אורך החודש לא כתוב">?</em></div>${a.length?`<p>${a.map(f=>(f.d?f.d+' ':'')+f.name).join(' · ')}</p>`:''}</div></div>`}).join('')}</div><p class="note">סימן השאלה בסוף כל שורה: אורך החודש אינו כתוב.</p>`}
 const seasons=()=>`<div class="sea"><div><strong>חודש האביב</strong><span>חג המצות, שבעה ימים. פסח.</span></div><div><strong>קציר החיטים</strong><span>חג הקציר, הוא חג השבועות.</span></div><div><strong>צאת השנה</strong><span>חג האסיף.</span></div></div>`;

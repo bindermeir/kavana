@@ -22,5 +22,5 @@ while n < 3 * 364:
 MX = dict(je=[1,0,0,0,0,0,0,0,0], d=[1,1,0,0,0,0,0,0,0], p=[1,1,1,'עם השמש',0,0,0,0,0], ez=[1,1,1,0,0,0,0,0,0], pe=[1,1,1,1,0,0,0,0,0], en=[0,1,0,'חודש ירח לצד',1,1,0,0,0], ju=[1,1,1,'נשלל',0,1,0,0,0], q=[1,1,1,'סדרה לצד',1,1,1,0,0], ma=[1,1,0,0,0,0,0,0,0])
 h = open(HERE + '/template.html', encoding='utf8').read(); p = HERE + '/q503.html'
 j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-for a, b in (('@@DATA@@', j(SYS)), ('@@COURSES@@', j(C)), ('@@SERIES@@', j(ser)), ('@@MATRIX@@', j(MX)), ('@@Q503@@', open(p, encoding='utf8').read() if os.path.exists(p) else '')): h = h.replace(a, b)
+for a, b in (('@@DATA@@', j(SYS)), ('@@COURSES@@', j(C)), ('@@SERIES@@', j(ser)), ('@@MATRIX@@', j(MX)), ('@@Q503@@', open(p, encoding='utf8').read() if os.path.exists(p) else ''), ('@@REEXAM@@', open(HERE + '/reexam.html', encoding='utf8').read())): h = h.replace(a, b)
 os.makedirs(ROOT + '/results/calendars', exist_ok=True); open(ROOT + '/results/calendars/index.html', 'w', encoding='utf8').write(h); print(len(h))
